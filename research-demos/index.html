@@ -80,15 +80,15 @@
     </nav>
     <section class="wrap hero" aria-labelledby="hero-title">
       <div>
-        <h1 id="hero-title">Eleven projects, one page each</h1>
-        <p>Prompt surface, training data, black-box feedback, model parameters. Each project has its own page: a 4K explainer, the method and the code.</p>
+        <h1 id="hero-title">Five published projects, one page each</h1>
+        <p>Prompt surface, training data, black-box feedback, the physical channel. Each project has its own page: a 4K explainer, the method and the code.</p>
         <a class="primary" href="#projects">Browse the projects <span aria-hidden="true">↓</span></a>
       </div>
       <div class="visual" aria-label="Jump to a project">
         <a class="blue" href="https://youshengithub.github.io/Unibreak-Code/"><strong>UniBreak</strong><span>prompt surface</span></a>
         <a class="green" href="https://youshengithub.github.io/SOPA-Code/"><strong>SOPA</strong><span>training graph</span></a>
         <a class="orange" href="https://youshengithub.github.io/GAQA-Code/"><strong>GAQA</strong><span>queries and feedback</span></a>
-        <a class="violet" href="https://youshengithub.github.io/Research-Demos/pinpoint/"><strong>PinPoint</strong><span>weights, located</span></a>
+        <a class="gold" href="https://youshengithub.github.io/Infrared-Attack/"><strong>Infrared</strong><span>the physical channel</span></a>
       </div>
     </section>
   </header>
@@ -135,26 +135,13 @@
           <div class="actions"><a href="https://youshengithub.github.io/GAQA-Code/">Project page</a><a href="https://github.com/youshengithub/GAQA-Code">Code</a><a href="https://doi.org/10.1109/TEVC.2022.3231460">DOI</a></div>
         </div>
       </article>
-      <article class="teal">
-        <a class="player" href="https://youshengithub.github.io/GenChar-Code/">
-          <img src="genchar.webp" alt="GenChar explainer cover" width="1280" height="720" loading="lazy">
-          <span class="tag">4K · 3:12</span>
-        </a>
-        <div class="card">
-          <p class="topic">Clinical language models · IEEE JBHI, under review</p>
-          <h3>GenChar</h3>
-          <p>Character-level perturbations that make a clinical model answer wrongly without refusing, scored by five risk tiers.</p>
-          <dl class="finding"><dt>BioMistral, 2% perturbation budget</dt><dd>Medication error rises from 0.63 to 18.23 while refusal stays at 3.13%.</dd></dl>
-          <div class="actions"><a href="https://youshengithub.github.io/GenChar-Code/">Project page</a><a href="https://github.com/youshengithub/GenChar-Code">Code</a></div>
-        </div>
-      </article>
       <article class="gold">
         <a class="player" href="https://youshengithub.github.io/Infrared-Attack/">
           <img src="media/infrared.webp" alt="Infrared Attack explainer cover" width="1280" height="720" loading="lazy">
           <span class="tag">4K · 3:12</span>
         </a>
         <div class="card">
-          <p class="topic">Physical-world attack · arXiv:2607.26651</p>
+          <p class="topic">Physical-world attack · arXiv 2607.26651</p>
           <h3>Infrared Attack</h3>
           <p>A modulated infrared source makes an optical flow network read flicker as motion, in real time.</p>
           <dl class="finding"><dt>Recorded on the physical setup</dt><dd>Tens of watts of IR light corrupt the flow field without touching the network or the pipeline.</dd></dl>
@@ -167,80 +154,14 @@
           <span class="tag">4K · 3:12</span>
         </a>
         <div class="card">
-          <p class="topic">Multi-agent LLM coordination · arXiv:2608.01652</p>
+          <p class="topic">Multi-agent LLM coordination · arXiv 2608.01652</p>
           <h3>SyncPlan</h3>
           <p>Explicit synchronisation points and adaptive correction, so a team of agents does not drift apart on long tasks.</p>
           <dl class="finding"><dt>Failure mode addressed</dt><dd>Compounding drift: each agent conditions on its own context until the plan is unfixable.</dd></dl>
           <div class="actions"><a href="https://youshengithub.github.io/SyncPlan/">Project page</a><a href="https://github.com/youshengithub/SyncPlan">Code</a><a href="https://arxiv.org/abs/2608.01652">arXiv</a></div>
         </div>
       </article>
-      <article class="violet">
-        <a class="player" href="https://youshengithub.github.io/Research-Demos/pinpoint/">
-          <img src="media/pinpoint.webp" alt="PinPoint explainer cover" width="1280" height="720" loading="lazy">
-          <span class="tag">4K · 3:12</span>
-        </a>
-        <div class="card">
-          <p class="topic">Repairing safety behaviour · IEEE TNNLS, under review</p>
-          <h3>PinPoint</h3>
-          <p>Locate the weights that carry a model's refusal behaviour, then edit only those parameters.</p>
-          <dl class="finding"><dt>Both directions measured</dt><dd>Correct refusal on harmful prompts, and over-refusal plus utility on benign ones.</dd></dl>
-          <div class="actions"><a href="https://youshengithub.github.io/Research-Demos/pinpoint/">Project page</a></div>
-        </div>
-      </article>
-      <article class="orange">
-        <a class="player" href="https://youshengithub.github.io/Research-Demos/evoduo/">
-          <img src="media/evoduo.webp" alt="EvoDuo explainer cover" width="1280" height="720" loading="lazy">
-          <span class="tag">4K · 3:12</span>
-        </a>
-        <div class="card">
-          <p class="topic">Neural architecture search · Under review</p>
-          <h3>EvoDuo</h3>
-          <p>Separates the key that decides whether an evaluation can be reused from the encoding mutation acts on.</p>
-          <dl class="finding"><dt>Exhaustive audit</dt><dd>15,625 cell encodings, 12,205 ordered execution keys, 15,625 distinct states recovered.</dd></dl>
-          <div class="actions"><a href="https://youshengithub.github.io/Research-Demos/evoduo/">Project page</a></div>
-        </div>
-      </article>
-      <article class="blue">
-        <a class="player" href="https://youshengithub.github.io/Research-Demos/nanoalign/">
-          <img src="media/nanoalign.webp" alt="NanoAlign explainer cover" width="1280" height="720" loading="lazy">
-          <span class="tag">4K · 3:12</span>
-        </a>
-        <div class="card">
-          <p class="topic">Vision-language backdoors · Under review</p>
-          <h3>NanoAlign</h3>
-          <p>Remove a CLIP backdoor with no labels and no retraining by estimating the direction the trigger pushes along.</p>
-          <dl class="finding"><dt>What is edited</dt><dd>One row of the text anchor matrix; the encoder never moves.</dd></dl>
-          <div class="actions"><a href="https://youshengithub.github.io/Research-Demos/nanoalign/">Project page</a></div>
-        </div>
-      </article>
-      <article class="teal">
-        <a class="player" href="https://youshengithub.github.io/Research-Demos/minirep/">
-          <img src="media/minirep.webp" alt="MiniRep explainer cover" width="1280" height="720" loading="lazy">
-          <span class="tag">4K · 3:12</span>
-        </a>
-        <div class="card">
-          <p class="topic">Backdoor repair · Under review</p>
-          <h3>MiniRep</h3>
-          <p>A bounded, auditable edit to a small set of down-projection matrices — and a way to prove the bound held.</p>
-          <dl class="finding"><dt>Why success rate is not enough</dt><dd>A low attack success rate can hide label reversal, so accuracy is reported per class.</dd></dl>
-          <div class="actions"><a href="https://youshengithub.github.io/Research-Demos/minirep/">Project page</a></div>
-        </div>
-      </article>
-      <article class="green">
-        <a class="player" href="https://youshengithub.github.io/Research-Demos/depoison/">
-          <img src="media/depoison.webp" alt="DePoison explainer cover" width="1280" height="720" loading="lazy">
-          <span class="tag">4K · 3:12</span>
-        </a>
-        <div class="card">
-          <p class="topic">Backdoor interpretability · CVPR submission</p>
-          <h3>DePoison</h3>
-          <p>The heads that localise a CLIP backdoor are not the heads that carry it: edit them and the attack survives.</p>
-          <dl class="finding"><dt>Three repair routes compared</dt><dd>Deletion, perturbation and low-rank repair all fail; trigger-labelled fine-tuning works.</dd></dl>
-          <div class="actions"><a href="https://youshengithub.github.io/Research-Demos/depoison/">Project page</a></div>
-        </div>
-      </article>
     </div>
-    <p class="note">Five of these are still under review. Their code repositories stay private; the explainers are published here.</p>
   </main>
   <footer><div class="wrap"><span>Shen You · Research demos</span><a href="https://youshengithub.github.io/">Back to the homepage ↑</a></div></footer>
 </body>
