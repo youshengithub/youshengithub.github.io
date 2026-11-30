@@ -33,7 +33,7 @@ My research interests include **Adversarial Machine Learning**, **AI Security**,
 
 *IEEE Transactions on Evolutionary Computation* (Special Issue), SCI Q1, 2026
 
-[\[Paper\]](https://ieeexplore.ieee.org/document/10855453) [\[Google Scholar\]](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Ok_jDvgAAAAJ&citation_for_view=Ok_jDvgAAAAJ:eQOLeE2rZwMC)
+[\[Paper\]](https://ieeexplore.ieee.org/document/10855453) [\[Google Scholar\]](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Ok_jDvgAAAAJ&citation_for_view=Ok_jDvgAAAAJ:eQOLeE2rZwMC) [\[Project Page\]](https://youshengithub.github.io/Unibreak-Code/)
 
 A unified evolutionary token-level jailbreaking framework that reveals LLM vulnerabilities through perturbation optimization.
 </div>
@@ -48,7 +48,7 @@ A unified evolutionary token-level jailbreaking framework that reveals LLM vulne
 
 *IEEE Transactions on Evolutionary Computation*, Vol. 30, No. 3, pp. 1108–1122, SCI Q1, 2025
 
-[\[Paper\]](https://ieeexplore.ieee.org/document/10684800) [\[Google Scholar\]](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Ok_jDvgAAAAJ&citation_for_view=Ok_jDvgAAAAJ:zYLM7Y9cAGgC)
+[\[Paper\]](https://ieeexplore.ieee.org/document/10684800) [\[Google Scholar\]](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Ok_jDvgAAAAJ&citation_for_view=Ok_jDvgAAAAJ:zYLM7Y9cAGgC) [\[Project Page\]](https://youshengithub.github.io/SOPA-Code/)
 
 A sensitivity-oriented poisoning attack on self-supervised graph embedding models via bilevel evolutionary optimization.
 </div>
@@ -63,7 +63,7 @@ Wei Jiang, **Shen You**, Jinyu Zhan, Xupeng Wang, Hong Lei, Deepak Adhikari
 
 *IEEE Transactions on Evolutionary Computation*, Vol. 27, No. 4, pp. 832–847, SCI Q1, 2022 &nbsp; <span style="color:green">*(Student First Author)*</span>
 
-[\[Paper\]](https://ieeexplore.ieee.org/document/9988479) [\[Google Scholar\]](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Ok_jDvgAAAAJ&citation_for_view=Ok_jDvgAAAAJ:u-x6o8ySG0sC)
+[\[Paper\]](https://ieeexplore.ieee.org/document/9988479) [\[Google Scholar\]](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Ok_jDvgAAAAJ&citation_for_view=Ok_jDvgAAAAJ:u-x6o8ySG0sC) [\[Project Page\]](https://youshengithub.github.io/GAQA-Code/)
 
 A query-efficient black-box adversarial attack against defensive DNNs via multi-objective evolutionary optimization.
 </div>
@@ -105,6 +105,17 @@ A query-efficient black-box adversarial attack against defensive DNNs via multi-
   **Shen You**, Xiaoming Zhu, Weining Weng, Hefei Mei, ..., Ka-Chun Wong \
   *arXiv preprint arXiv:2608.01652*, 2026 \
   \[[arXiv](https://arxiv.org/abs/2608.01652)\]
+
+# 🎬 Research Demos
+
+四篇工作各有独立项目主页，含 4K 中文讲解视频（普通话旁白 + 中文字幕）、论文 PDF、方法说明与代码。
+
+- **[UniBreak](https://youshengithub.github.io/Unibreak-Code/)** — 进化式 Token 级越狱框架 · IEEE TEVC 2026
+- **[SOPA](https://youshengithub.github.io/SOPA-Code/)** — 自监督图嵌入的双层进化投毒 · IEEE TEVC 2025
+- **[GAQA](https://youshengithub.github.io/GAQA-Code/)** — 防御型 DNN 的多目标高效查询攻击 · IEEE TEVC 2023
+- **PinPoint** — 参数定位与局部修复的越狱防御 · IEEE TNNLS（在审，仓库私有）
+
+全部演示视频也汇总在 [Research Demos](https://youshengithub.github.io/research-demos/)。
 
 # 🎖 Honors and Awards
 - *2025* &nbsp; **CityU Research Tuition Scholarship**, City University of Hong Kong (top < 8%)
