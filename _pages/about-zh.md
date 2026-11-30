@@ -107,14 +107,19 @@ A query-efficient black-box adversarial attack against defensive DNNs via multi-
 
 # 🎬 研究演示
 
-每篇工作都有独立项目主页：4K 讲解视频（普通话或英文旁白）或论文全文，配方法说明与代码。
+每篇工作都有独立项目主页：4K 讲解视频（英文旁白，一键切中文）、方法拆解与实验结论。
 
 - **[UniBreak](https://youshengithub.github.io/Unibreak-Code/)** — 进化式 Token 级越狱 · IEEE TEVC 2026
 - **[SOPA](https://youshengithub.github.io/SOPA-Code/)** — 自监督图嵌入的双层进化投毒 · IEEE TEVC 2025
 - **[GAQA](https://youshengithub.github.io/GAQA-Code/)** — 防御型 DNN 的查询高效多目标攻击 · IEEE TEVC 2023
 - **[GenChar](https://youshengithub.github.io/GenChar-Code/)** — 医疗大模型的字符级鲁棒性评估 · IEEE JBHI（在审）
-- **PinPoint** — 越狱防御中的参数定位与修复 · IEEE TNNLS（在审）
-- **EvoDuo**、**NanoAlign**、**MiniRep**、**DePoison**、**SyncPlan**、**红外光流** — 在审，论文与代码暂未公开。
+- **[红外光流攻击](https://youshengithub.github.io/Infrared-Attack/)** — 针对光流估计网络的物理实时红外攻击 · arXiv 2607.26651
+- **[SyncPlan](https://youshengithub.github.io/SyncPlan/)** — 长程任务中的多智能体协作 · arXiv 2608.01652
+- **[PinPoint](https://youshengithub.github.io/Research-Demos/pinpoint/)** — 越狱防御中的参数定位与修复 · IEEE TNNLS（在审）
+- **[EvoDuo](https://youshengithub.github.io/Research-Demos/evoduo/)** — 进化式 NAS 中的复用键与变异状态（在审）
+- **[NanoAlign](https://youshengithub.github.io/Research-Demos/nanoalign/)** — CLIP 后门的免训练中和（在审）
+- **[MiniRep](https://youshengithub.github.io/Research-Demos/minirep/)** — 可审计的有界后门修复（在审）
+- **[DePoison](https://youshengithub.github.io/Research-Demos/depoison/)** — 改掉承载后门的注意力头为什么去不掉后门（CVPR 投稿）
 
 全部讲解视频汇总在 [研究演示](https://youshengithub.github.io/research-demos/)。
 

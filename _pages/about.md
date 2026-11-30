@@ -111,14 +111,19 @@ A query-efficient black-box adversarial attack against defensive DNNs via multi-
 
 # 🎬 Research Demos
 
-Each project has its own page: a 4K explainer (Mandarin or English narration) or the paper, with the method and the code.
+Every project has its own page with a 4K explainer (English narration, Mandarin one click away), the method and the reported results.
 
 - **[UniBreak](https://youshengithub.github.io/Unibreak-Code/)** — evolutionary token-level jailbreaking · IEEE TEVC 2026
 - **[SOPA](https://youshengithub.github.io/SOPA-Code/)** — bilevel evolutionary poisoning of self-supervised graph embeddings · IEEE TEVC 2025
 - **[GAQA](https://youshengithub.github.io/GAQA-Code/)** — query-efficient multiobjective attack on defensive DNNs · IEEE TEVC 2023
 - **[GenChar](https://youshengithub.github.io/GenChar-Code/)** — character-level robustness evaluation for clinical LLMs · IEEE JBHI (under review)
-- **PinPoint** — parameter localisation and repair for jailbreak defence · IEEE TNNLS (under review)
-- **EvoDuo**, **NanoAlign**, **MiniRep**, **DePoison**, **SyncPlan**, **Infrared Optical Flow** — under review; papers and code are private for now.
+- **[Infrared Attack](https://youshengithub.github.io/Infrared-Attack/)** — physically real-time infrared attack on optical flow · arXiv 2607.26651
+- **[SyncPlan](https://youshengithub.github.io/SyncPlan/)** — long-horizon LLM coordination · arXiv 2608.01652
+- **[PinPoint](https://youshengithub.github.io/Research-Demos/pinpoint/)** — parameter localisation and repair for jailbreak defence · IEEE TNNLS (under review)
+- **[EvoDuo](https://youshengithub.github.io/Research-Demos/evoduo/)** — fitness reuse and mutation state in evolutionary NAS (under review)
+- **[NanoAlign](https://youshengithub.github.io/Research-Demos/nanoalign/)** — training-free neutralisation of CLIP backdoors (under review)
+- **[MiniRep](https://youshengithub.github.io/Research-Demos/minirep/)** — bounded parameter editing for auditable backdoor repair (under review)
+- **[DePoison](https://youshengithub.github.io/Research-Demos/depoison/)** — why editing the heads that localise a CLIP backdoor does not remove it (CVPR submission)
 
 All explainers are collected in [Research Demos](https://youshengithub.github.io/research-demos/).
 
