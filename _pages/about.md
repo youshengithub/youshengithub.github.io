@@ -108,11 +108,12 @@ A query-efficient black-box adversarial attack against defensive DNNs via multi-
 
 # 🎬 Research Demos
 
-四篇工作各有独立项目主页，含 4K 中文讲解视频（普通话旁白 + 中文字幕）、论文 PDF、方法说明与代码。
+以下工作各有独立项目主页：4K 中文讲解（普通话旁白 + 中文字幕）或论文全文，配方法说明与代码。
 
 - **[UniBreak](https://youshengithub.github.io/Unibreak-Code/)** — 进化式 Token 级越狱框架 · IEEE TEVC 2026
 - **[SOPA](https://youshengithub.github.io/SOPA-Code/)** — 自监督图嵌入的双层进化投毒 · IEEE TEVC 2025
 - **[GAQA](https://youshengithub.github.io/GAQA-Code/)** — 防御型 DNN 的多目标高效查询攻击 · IEEE TEVC 2023
+- **[GenChar](https://youshengithub.github.io/GenChar-Code/)** — 医疗大模型的字符级扰动鲁棒性评估 · IEEE JBHI（在审）
 - **PinPoint** — 参数定位与局部修复的越狱防御 · IEEE TNNLS（在审，仓库私有）
 
 全部演示视频也汇总在 [Research Demos](https://youshengithub.github.io/research-demos/)。
