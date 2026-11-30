@@ -124,7 +124,7 @@ A query-efficient black-box adversarial attack against defensive DNNs via multi-
 全部讲解视频汇总在 [研究演示](https://youshengithub.github.io/research-demos/)。
 
 # 🎖 荣誉与奖励
-- *2025* &nbsp; **CityU Research Tuition Scholarship**，香港城市大学（前 8%）
+- *2025* &nbsp; **CityU Research Tuition Scholarship**，香港城市大学（前 5%）
 - *2023.11* &nbsp; **研究生国家奖学金**，中国（前 4%）🏆
 - *2023.11* &nbsp; **四川省优秀毕业生**（前 4%）
 - *2023.11* &nbsp; 电子科技大学研究生一等学业奖学金（前 7%）× 2

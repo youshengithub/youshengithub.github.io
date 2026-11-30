@@ -128,7 +128,7 @@ Every project has its own page with a 4K explainer (English narration, Mandarin 
 All explainers are collected in [Research Demos](https://youshengithub.github.io/research-demos/).
 
 # 🎖 Honors and Awards
-- *2025* &nbsp; **CityU Research Tuition Scholarship**, City University of Hong Kong (top < 8%)
+- *2025* &nbsp; **CityU Research Tuition Scholarship**, City University of Hong Kong (top < 5%)
 - *2023.11* &nbsp; **National Scholarship for Graduate Students**, China (top 4%) 🏆
 - *2023.11* &nbsp; **Outstanding Graduate**, Sichuan Province (top 4%)
 - *2023.11* &nbsp; First-Class Scholarship for Graduate Students, UESTC (top 7%) × 2
