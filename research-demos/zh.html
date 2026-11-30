@@ -3,10 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="游珅及合作者的模型安全研究：每篇论文一个项目主页，含 4K 中文讲解、论文 PDF 与方法说明。">
-  <meta name="theme-color" content="#101a23">
-  <title>模型安全研究 · Shen You</title>
-  <style>
+  <meta name="description" content="Research demos: one project page per paper, with a 4K explainer, the method and the code.">
+  <title>研究演示 · 游珅</title>
+<style>
     :root { color-scheme: light; --text: #13242e; --muted: #465963; --paper: #f5f5ef; --dark: #101a23; --mint: #a4ead3; --border: #d6ddd6; --link: #176b59; }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
@@ -67,86 +66,182 @@
     }
     @media (max-width: 395px) { nav .name span { display: none; } }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-  </style>
+      .teal  { --key: #8fd0c8; --tint: #e3f0ee; --deep: #1f635c; --media: #15302e; }
+    .gold  { --key: #e8c66a; --tint: #f6efdc; --deep: #7a5c14; --media: #322a16; }
+    .slate { --key: #9fb6c9; --tint: #e6ebef; --deep: #3c5567; --media: #1a2731; }
+    .note { color: var(--muted); font-size: .88rem; margin-top: 10px; }
+</style>
 </head>
 <body>
   <header class="mast">
-    <nav class="wrap" aria-label="站点导航">
+    <nav class="wrap" aria-label="Site navigation">
       <a class="name" href="https://youshengithub.github.io/">Shen You <span>游珅</span></a>
-      <div><a href="index.html" hreflang="en">English</a><a href="#projects">研究项目</a><a href="https://youshengithub.github.io/#selected-publications">论文</a></div>
+      <div><a href="index.html" hreflang="en">English</a><a href="#projects">研究项目</a><a href="https://youshengithub.github.io/zh/#selected-publications">论文</a></div>
     </nav>
     <section class="wrap hero" aria-labelledby="hero-title">
       <div>
-        <h1 id="hero-title">模型安全的四个研究视角</h1>
-        <p>输入表达、训练数据、黑盒反馈与模型参数。每个项目一个独立主页：4K 中文讲解、论文原文与方法说明。</p>
-        <a class="primary" href="#projects">进入项目主页 <span aria-hidden="true">↓</span></a>
+        <h1 id="hero-title">十一项工作，各有独立主页</h1>
+        <p>提示词表面、训练数据、黑盒反馈、模型参数。每项工作都有自己的页面：4K 讲解视频、方法拆解和代码。</p>
+        <a class="primary" href="#projects">浏览项目 <span aria-hidden="true">↓</span></a>
       </div>
-      <div class="visual" aria-label="跳转到各项目">
-        <a class="blue" href="#unibreak"><strong>UniBreak</strong><span>提示表达与安全判断</span></a>
-        <a class="green" href="#sopa"><strong>SOPA</strong><span>训练图与下游表示</span></a>
-        <a class="orange" href="#gaqa"><strong>GAQA</strong><span>黑盒反馈与查询成本</span></a>
-        <a class="violet" href="#pinpoint"><strong>PinPoint</strong><span>定位权重与局部修复</span></a>
+      <div class="visual" aria-label="Jump to a project">
+        <a class="blue" href="https://youshengithub.github.io/Unibreak-Code/"><strong>UniBreak</strong><span>提示词表面</span></a>
+        <a class="green" href="https://youshengithub.github.io/SOPA-Code/"><strong>SOPA</strong><span>训练图与表示</span></a>
+        <a class="orange" href="https://youshengithub.github.io/GAQA-Code/"><strong>GAQA</strong><span>黑盒反馈与查询</span></a>
+        <a class="violet" href="https://youshengithub.github.io/Research-Demos/pinpoint/"><strong>PinPoint</strong><span>权重定位与修复</span></a>
       </div>
     </section>
   </header>
   <main class="wrap" id="projects">
     <h2>项目主页</h2>
-    <p class="intro">每支视频独立讲解背景、方法和评估，配有普通话旁白及中文字幕；配套论文 PDF 与代码在同页可查。</p>
+    <p class="intro">每支讲解都独立讲清背景、方法与评测，论文与代码也放在同一页。</p>
     <div class="projects">
-      <article class="blue" id="unibreak">
-        <a class="player" href="https://youshengithub.github.io/Unibreak-Code/" aria-label="进入 UniBreak 项目主页">
-          <img src="unibreak.webp" alt="UniBreak 讲解视频封面" width="1280" height="720" loading="lazy">
-          <span class="tag">4K · 3:09</span>
+      <article class="blue">
+        <a class="player" href="https://youshengithub.github.io/Unibreak-Code/">
+          <img src="unibreak.webp" alt="UniBreak explainer cover" width="1280" height="720" loading="lazy">
+          <span class="tag">4K · 3:12</span>
         </a>
         <div class="card">
-          <p class="topic">语言模型安全</p>
+          <p class="topic">语言模型安全 · IEEE TEVC 2026</p>
           <h3>UniBreak</h3>
-          <p>在词元层面研究提示变化如何影响模型的安全判断，并区分白盒与黑盒的评估条件。</p>
-          <dl class="finding"><dt>三组白盒实验</dt><dd>论文报告相对基线的攻击成功率提升为 62.36%、57.89% 和 64.81%。</dd></dl>
-          <div class="actions"><a href="https://youshengithub.github.io/Unibreak-Code/">项目主页</a><a href="https://github.com/youshengithub/Unibreak-Code">代码仓库</a><a href="https://doi.org/10.1109/TEVC.2026.3656951">论文 DOI</a></div>
+          <p>进化式 Token 级越狱框架：只改提示词表面，就能改变模型的安全判断。</p>
+          <dl class="finding"><dt>三个白盒设置</dt><dd>相比基线分别提升 62.36%、57.89%、64.81%。</dd></dl>
+          <div class="actions"><a href="https://youshengithub.github.io/Unibreak-Code/">项目主页</a><a href="https://github.com/youshengithub/Unibreak-Code">代码</a><a href="https://doi.org/10.1109/TEVC.2026.3656951">DOI</a></div>
         </div>
       </article>
-      <article class="green" id="sopa">
-        <a class="player" href="https://youshengithub.github.io/SOPA-Code/" aria-label="进入 SOPA 项目主页">
-          <img src="sopa.webp" alt="SOPA 讲解视频封面" width="1280" height="720" loading="lazy">
-          <span class="tag">4K · 3:09</span>
+      <article class="green">
+        <a class="player" href="https://youshengithub.github.io/SOPA-Code/">
+          <img src="sopa.webp" alt="SOPA explainer cover" width="1280" height="720" loading="lazy">
+          <span class="tag">4K · 3:12</span>
         </a>
         <div class="card">
-          <p class="topic">图表示学习</p>
+          <p class="topic">图表示学习 · IEEE TEVC 2025</p>
           <h3>SOPA</h3>
-          <p>用双层视角研究训练图的结构和节点属性发生变化后，影响怎样传到自监督表示和下游分类。</p>
-          <dl class="finding"><dt>两种训练图变化</dt><dd>论文报告在仅结构和结构加属性的实验中，节点分类准确率相对已有方法平均降低 3% 和 4.5%。</dd></dl>
-          <div class="actions"><a href="https://youshengithub.github.io/SOPA-Code/">项目主页</a><a href="https://github.com/youshengithub/SOPA-Code">代码仓库</a><a href="https://doi.org/10.1109/TEVC.2025.3586128">论文 DOI</a></div>
+          <p>从双层视角看训练图的改动如何传到自监督图嵌入，再传到下游分类器。</p>
+          <dl class="finding"><dt>仅结构，以及结构加属性</dt><dd>相比现有方法，节点分类准确率平均下降 3% 与 4.5%。</dd></dl>
+          <div class="actions"><a href="https://youshengithub.github.io/SOPA-Code/">项目主页</a><a href="https://github.com/youshengithub/SOPA-Code">代码</a><a href="https://doi.org/10.1109/TEVC.2025.3586128">DOI</a></div>
         </div>
       </article>
-      <article class="orange" id="gaqa">
-        <a class="player" href="https://youshengithub.github.io/GAQA-Code/" aria-label="进入 GAQA 项目主页">
-          <img src="gaqa.webp" alt="GAQA 讲解视频封面" width="1280" height="720" loading="lazy">
-          <span class="tag">4K · 3:09</span>
+      <article class="orange">
+        <a class="player" href="https://youshengithub.github.io/GAQA-Code/">
+          <img src="gaqa.webp" alt="GAQA explainer cover" width="1280" height="720" loading="lazy">
+          <span class="tag">4K · 3:12</span>
         </a>
         <div class="card">
-          <p class="topic">黑盒图像分类</p>
+          <p class="topic">黑盒图像分类 · IEEE TEVC 2023</p>
           <h3>GAQA</h3>
-          <p>用多目标方法评估图像分类模型的鲁棒性，同时衡量扰动幅度、分类变化和查询成本。</p>
-          <dl class="finding"><dt>平均降幅与最高降幅</dt><dd>相应实验报告无防御模型平均少用 52.95% 的查询，有防御模型的查询降幅最高为 70.92%。</dd></dl>
-          <div class="actions"><a href="https://youshengithub.github.io/GAQA-Code/">项目主页</a><a href="https://github.com/youshengithub/GAQA-Code">代码仓库</a><a href="https://doi.org/10.1109/TEVC.2022.3231460">论文 DOI</a></div>
+          <p>多目标地探测图像分类器，同时衡量扰动量、标签变化与查询代价。</p>
+          <dl class="finding"><dt>查询节省</dt><dd>无防御模型少用 52.95% 查询，有防御时最多少用 70.92%。</dd></dl>
+          <div class="actions"><a href="https://youshengithub.github.io/GAQA-Code/">项目主页</a><a href="https://github.com/youshengithub/GAQA-Code">代码</a><a href="https://doi.org/10.1109/TEVC.2022.3231460">DOI</a></div>
         </div>
       </article>
-      <article class="violet" id="pinpoint">
-        <div class="player" aria-label="PinPoint 讲解视频封面">
-          <img src="pinpoint.webp" alt="PinPoint 讲解视频封面" width="1280" height="720" loading="lazy">
-          <span class="tag">4K · 2:43</span>
-        </div>
+      <article class="teal">
+        <a class="player" href="https://youshengithub.github.io/GenChar-Code/">
+          <img src="genchar.webp" alt="GenChar explainer cover" width="1280" height="720" loading="lazy">
+          <span class="tag">4K · 3:12</span>
+        </a>
         <div class="card">
-          <p class="topic">模型安全行为修复</p>
+          <p class="topic">医疗大模型 · IEEE JBHI，在审</p>
+          <h3>GenChar</h3>
+          <p>字符级扰动让医疗模型安静地答错而不拒答，并按五个风险等级打分。</p>
+          <dl class="finding"><dt>BioMistral，2% 扰动预算</dt><dd>用药错误从 0.63 升到 18.23，而拒答率只有 3.13%。</dd></dl>
+          <div class="actions"><a href="https://youshengithub.github.io/GenChar-Code/">项目主页</a><a href="https://github.com/youshengithub/GenChar-Code">代码</a></div>
+        </div>
+      </article>
+      <article class="gold">
+        <a class="player" href="https://youshengithub.github.io/Infrared-Attack/">
+          <img src="media/infrared.webp" alt="Infrared Attack explainer cover" width="1280" height="720" loading="lazy">
+          <span class="tag">4K · 3:12</span>
+        </a>
+        <div class="card">
+          <p class="topic">物理世界攻击 · arXiv:2607.26651</p>
+          <h3>Infrared Attack</h3>
+          <p>调制过的红外光源让光流网络把闪烁当成运动，而且是实时的。</p>
+          <dl class="finding"><dt>物理装置实录</dt><dd>几十瓦红外光即可破坏光流场，不接触网络也不接触管线。</dd></dl>
+          <div class="actions"><a href="https://youshengithub.github.io/Infrared-Attack/">项目主页</a><a href="https://github.com/youshengithub/Infrared-Attack">代码</a><a href="https://arxiv.org/abs/2607.26651">arXiv</a></div>
+        </div>
+      </article>
+      <article class="slate">
+        <a class="player" href="https://youshengithub.github.io/SyncPlan/">
+          <img src="media/syncplan.webp" alt="SyncPlan explainer cover" width="1280" height="720" loading="lazy">
+          <span class="tag">4K · 3:12</span>
+        </a>
+        <div class="card">
+          <p class="topic">多智能体协作 · arXiv:2608.01652</p>
+          <h3>SyncPlan</h3>
+          <p>显式同步点加自适应纠偏，让一组 agent 在长程任务里不至于越走越散。</p>
+          <dl class="finding"><dt>针对的失效模式</dt><dd>累积漂移：每个 agent 只看自己的上下文，直到计划已经救不回来。</dd></dl>
+          <div class="actions"><a href="https://youshengithub.github.io/SyncPlan/">项目主页</a><a href="https://github.com/youshengithub/SyncPlan">代码</a><a href="https://arxiv.org/abs/2608.01652">arXiv</a></div>
+        </div>
+      </article>
+      <article class="violet">
+        <a class="player" href="https://youshengithub.github.io/Research-Demos/pinpoint/">
+          <img src="media/pinpoint.webp" alt="PinPoint explainer cover" width="1280" height="720" loading="lazy">
+          <span class="tag">4K · 3:12</span>
+        </a>
+        <div class="card">
+          <p class="topic">修复安全行为 · IEEE TNNLS，在审</p>
           <h3>PinPoint</h3>
-          <p>用临时更新定位影响安全判断的权重，再通过局部参数更新修复模型的拒绝和回答行为。</p>
-          <dl class="finding"><dt>分别评估两类行为</dt><dd>在有害请求上看正确拒绝，在正常请求上看误拒和回答效用。</dd></dl>
-          <div class="actions"><a href="https://github.com/youshengithub/TNNLS">项目仓库（需访问权限）</a></div>
+          <p>定位承载模型拒绝行为的权重，然后只改这些参数。</p>
+          <dl class="finding"><dt>两侧都测</dt><dd>有害提示上的正确拒绝，以及无害提示上的过度拒绝与可用性。</dd></dl>
+          <div class="actions"><a href="https://youshengithub.github.io/Research-Demos/pinpoint/">项目主页</a></div>
+        </div>
+      </article>
+      <article class="orange">
+        <a class="player" href="https://youshengithub.github.io/Research-Demos/evoduo/">
+          <img src="media/evoduo.webp" alt="EvoDuo explainer cover" width="1280" height="720" loading="lazy">
+          <span class="tag">4K · 3:12</span>
+        </a>
+        <div class="card">
+          <p class="topic">神经架构搜索 · 在审</p>
+          <h3>EvoDuo</h3>
+          <p>把「能否复用评估」的键，和变异算子作用的编码分开。</p>
+          <dl class="finding"><dt>穷举审计</dt><dd>15,625 个编码，12,205 个执行键，恢复出 15,625 个不同状态。</dd></dl>
+          <div class="actions"><a href="https://youshengithub.github.io/Research-Demos/evoduo/">项目主页</a></div>
+        </div>
+      </article>
+      <article class="blue">
+        <a class="player" href="https://youshengithub.github.io/Research-Demos/nanoalign/">
+          <img src="media/nanoalign.webp" alt="NanoAlign explainer cover" width="1280" height="720" loading="lazy">
+          <span class="tag">4K · 3:12</span>
+        </a>
+        <div class="card">
+          <p class="topic">视觉语言模型后门 · 在审</p>
+          <h3>NanoAlign</h3>
+          <p>不用标签、不用重训，靠估计触发器推开的方向去掉 CLIP 后门。</p>
+          <dl class="finding"><dt>改动范围</dt><dd>文本锚矩阵的一行；编码器完全不动。</dd></dl>
+          <div class="actions"><a href="https://youshengithub.github.io/Research-Demos/nanoalign/">项目主页</a></div>
+        </div>
+      </article>
+      <article class="teal">
+        <a class="player" href="https://youshengithub.github.io/Research-Demos/minirep/">
+          <img src="media/minirep.webp" alt="MiniRep explainer cover" width="1280" height="720" loading="lazy">
+          <span class="tag">4K · 3:12</span>
+        </a>
+        <div class="card">
+          <p class="topic">后门修复 · 在审</p>
+          <h3>MiniRep</h3>
+          <p>对一小组 down-projection 矩阵做有界、可审计的编辑，并能证明边界没被突破。</p>
+          <dl class="finding"><dt>为什么成功率不够</dt><dd>低成功率可能掩盖标签反转，所以逐类报告准确率。</dd></dl>
+          <div class="actions"><a href="https://youshengithub.github.io/Research-Demos/minirep/">项目主页</a></div>
+        </div>
+      </article>
+      <article class="green">
+        <a class="player" href="https://youshengithub.github.io/Research-Demos/depoison/">
+          <img src="media/depoison.webp" alt="DePoison explainer cover" width="1280" height="720" loading="lazy">
+          <span class="tag">4K · 3:12</span>
+        </a>
+        <div class="card">
+          <p class="topic">后门可解释性 · CVPR 投稿</p>
+          <h3>DePoison</h3>
+          <p>定位到后门的注意力头，并不是承载后门的头：改掉它们，攻击照旧。</p>
+          <dl class="finding"><dt>三条修复路线对比</dt><dd>删除、扰动、低秩修复都失败；用触发标签微调才有效。</dd></dl>
+          <div class="actions"><a href="https://youshengithub.github.io/Research-Demos/depoison/">项目主页</a></div>
         </div>
       </article>
     </div>
+    <p class="note">其中五项仍在评审，代码仓库保持私有，讲解先公开发布。</p>
   </main>
-  <footer><div class="wrap"><span>Shen You · 研究演示</span><a href="https://youshengithub.github.io/">返回个人主页 ↑</a></div></footer>
+  <footer><div class="wrap"><span>游珅 · 研究演示</span><a href="https://youshengithub.github.io/zh/">返回主页 ↑</a></div></footer>
 </body>
 </html>

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Research demos: one project page per paper, with a 4K explainer, the paper and the code.">
+  <meta name="description" content="Research demos: one project page per paper, with a 4K explainer, the method and the code.">
   <title>Research Demos · Shen You</title>
 <style>
     :root { color-scheme: light; --text: #13242e; --muted: #465963; --paper: #f5f5ef; --dark: #101a23; --mint: #a4ead3; --border: #d6ddd6; --link: #176b59; }
@@ -66,7 +66,11 @@
     }
     @media (max-width: 395px) { nav .name span { display: none; } }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-  </style>
+      .teal  { --key: #8fd0c8; --tint: #e3f0ee; --deep: #1f635c; --media: #15302e; }
+    .gold  { --key: #e8c66a; --tint: #f6efdc; --deep: #7a5c14; --media: #322a16; }
+    .slate { --key: #9fb6c9; --tint: #e6ebef; --deep: #3c5567; --media: #1a2731; }
+    .note { color: var(--muted); font-size: .88rem; margin-top: 10px; }
+</style>
 </head>
 <body>
   <header class="mast">
@@ -76,15 +80,15 @@
     </nav>
     <section class="wrap hero" aria-labelledby="hero-title">
       <div>
-        <h1 id="hero-title">Four angles on model security</h1>
-        <p>Prompt surface, training data, black-box feedback and model parameters. Each project has its own page: a 4K explainer, the paper and the code.</p>
+        <h1 id="hero-title">Eleven projects, one page each</h1>
+        <p>Prompt surface, training data, black-box feedback, model parameters. Each project has its own page: a 4K explainer, the method and the code.</p>
         <a class="primary" href="#projects">Browse the projects <span aria-hidden="true">↓</span></a>
       </div>
       <div class="visual" aria-label="Jump to a project">
-        <a class="blue" href="#unibreak"><strong>UniBreak</strong><span>prompt surface and safety</span></a>
-        <a class="green" href="#sopa"><strong>SOPA</strong><span>training graph and representation</span></a>
-        <a class="orange" href="#gaqa"><strong>GAQA</strong><span>black-box feedback and query cost</span></a>
-        <a class="violet" href="#pinpoint"><strong>PinPoint</strong><span>locating weights and repairing them</span></a>
+        <a class="blue" href="https://youshengithub.github.io/Unibreak-Code/"><strong>UniBreak</strong><span>prompt surface</span></a>
+        <a class="green" href="https://youshengithub.github.io/SOPA-Code/"><strong>SOPA</strong><span>training graph</span></a>
+        <a class="orange" href="https://youshengithub.github.io/GAQA-Code/"><strong>GAQA</strong><span>queries and feedback</span></a>
+        <a class="violet" href="https://youshengithub.github.io/Research-Demos/pinpoint/"><strong>PinPoint</strong><span>weights, located</span></a>
       </div>
     </section>
   </header>
@@ -92,69 +96,151 @@
     <h2>Project pages</h2>
     <p class="intro">Each explainer covers the background, the method and the evaluation on its own; the paper and the code sit on the same page.</p>
     <div class="projects">
-      <article class="blue" id="unibreak">
+      <article class="blue">
         <a class="player" href="https://youshengithub.github.io/Unibreak-Code/">
           <img src="unibreak.webp" alt="UniBreak explainer cover" width="1280" height="720" loading="lazy">
           <span class="tag">4K · 3:12</span>
         </a>
         <div class="card">
-          <p class="topic">Language model safety</p>
+          <p class="topic">Language model safety · IEEE TEVC 2026</p>
           <h3>UniBreak</h3>
-          <p>How changes in the prompt surface affect a model's safety judgement, evaluated under both white-box and black-box access.</p>
-          <dl class="finding"><dt>Three white-box settings</dt><dd>The paper reports attack-success gains of 62.36%, 57.89% and 64.81% over the baselines.</dd></dl>
+          <p>An evolutionary token-level jailbreaking framework: how the prompt surface alone can move a model's safety judgement.</p>
+          <dl class="finding"><dt>Three white-box settings</dt><dd>Attack-success gains of 62.36%, 57.89% and 64.81% over the baselines.</dd></dl>
           <div class="actions"><a href="https://youshengithub.github.io/Unibreak-Code/">Project page</a><a href="https://github.com/youshengithub/Unibreak-Code">Code</a><a href="https://doi.org/10.1109/TEVC.2026.3656951">DOI</a></div>
         </div>
       </article>
-      <article class="green" id="sopa">
+      <article class="green">
         <a class="player" href="https://youshengithub.github.io/SOPA-Code/">
           <img src="sopa.webp" alt="SOPA explainer cover" width="1280" height="720" loading="lazy">
           <span class="tag">4K · 3:12</span>
         </a>
         <div class="card">
-          <p class="topic">Graph representation learning</p>
+          <p class="topic">Graph representation learning · IEEE TEVC 2025</p>
           <h3>SOPA</h3>
-          <p>A bilevel view of how changes to the training graph reach the self-supervised representation and the downstream classifier.</p>
-          <dl class="finding"><dt>Two kinds of graph change</dt><dd>Node-classification accuracy drops by 3% and 4.5% on average against existing methods, on structure-only and structure-plus-attribute settings.</dd></dl>
+          <p>A bilevel view of how changes to the training graph reach the self-supervised embedding and the downstream classifier.</p>
+          <dl class="finding"><dt>Structure-only and structure-plus-attribute</dt><dd>Node-classification accuracy drops by 3% and 4.5% on average against existing methods.</dd></dl>
           <div class="actions"><a href="https://youshengithub.github.io/SOPA-Code/">Project page</a><a href="https://github.com/youshengithub/SOPA-Code">Code</a><a href="https://doi.org/10.1109/TEVC.2025.3586128">DOI</a></div>
         </div>
       </article>
-      <article class="orange" id="gaqa">
+      <article class="orange">
         <a class="player" href="https://youshengithub.github.io/GAQA-Code/">
           <img src="gaqa.webp" alt="GAQA explainer cover" width="1280" height="720" loading="lazy">
           <span class="tag">4K · 3:12</span>
         </a>
         <div class="card">
-          <p class="topic">Black-box image classification</p>
+          <p class="topic">Black-box image classification · IEEE TEVC 2023</p>
           <h3>GAQA</h3>
-          <p>A multiobjective way to probe image classifiers, measuring perturbation size, label change and query cost at the same time.</p>
-          <dl class="finding"><dt>Average and best-case savings</dt><dd>The reported runs use 52.95% fewer queries on undefended models and up to 70.92% fewer on defended ones.</dd></dl>
+          <p>A multiobjective way to probe image classifiers, measuring perturbation size, label change and query cost at once.</p>
+          <dl class="finding"><dt>Query savings</dt><dd>52.95% fewer queries on undefended models, up to 70.92% on defended ones.</dd></dl>
           <div class="actions"><a href="https://youshengithub.github.io/GAQA-Code/">Project page</a><a href="https://github.com/youshengithub/GAQA-Code">Code</a><a href="https://doi.org/10.1109/TEVC.2022.3231460">DOI</a></div>
         </div>
       </article>
-      <article class="violet" id="pinpoint">
-        <div class="player">
-          <img src="pinpoint.webp" alt="PinPoint explainer cover" width="1280" height="720" loading="lazy">
+      <article class="teal">
+        <a class="player" href="https://youshengithub.github.io/GenChar-Code/">
+          <img src="genchar.webp" alt="GenChar explainer cover" width="1280" height="720" loading="lazy">
           <span class="tag">4K · 3:12</span>
-        </div>
+        </a>
         <div class="card">
-          <p class="topic">Repairing safety behaviour</p>
+          <p class="topic">Clinical language models · IEEE JBHI, under review</p>
+          <h3>GenChar</h3>
+          <p>Character-level perturbations that make a clinical model answer wrongly without refusing, scored by five risk tiers.</p>
+          <dl class="finding"><dt>BioMistral, 2% perturbation budget</dt><dd>Medication error rises from 0.63 to 18.23 while refusal stays at 3.13%.</dd></dl>
+          <div class="actions"><a href="https://youshengithub.github.io/GenChar-Code/">Project page</a><a href="https://github.com/youshengithub/GenChar-Code">Code</a></div>
+        </div>
+      </article>
+      <article class="gold">
+        <a class="player" href="https://youshengithub.github.io/Infrared-Attack/">
+          <img src="media/infrared.webp" alt="Infrared Attack explainer cover" width="1280" height="720" loading="lazy">
+          <span class="tag">4K · 3:12</span>
+        </a>
+        <div class="card">
+          <p class="topic">Physical-world attack · arXiv:2607.26651</p>
+          <h3>Infrared Attack</h3>
+          <p>A modulated infrared source makes an optical flow network read flicker as motion, in real time.</p>
+          <dl class="finding"><dt>Recorded on the physical setup</dt><dd>Tens of watts of IR light corrupt the flow field without touching the network or the pipeline.</dd></dl>
+          <div class="actions"><a href="https://youshengithub.github.io/Infrared-Attack/">Project page</a><a href="https://github.com/youshengithub/Infrared-Attack">Code</a><a href="https://arxiv.org/abs/2607.26651">arXiv</a></div>
+        </div>
+      </article>
+      <article class="slate">
+        <a class="player" href="https://youshengithub.github.io/SyncPlan/">
+          <img src="media/syncplan.webp" alt="SyncPlan explainer cover" width="1280" height="720" loading="lazy">
+          <span class="tag">4K · 3:12</span>
+        </a>
+        <div class="card">
+          <p class="topic">Multi-agent LLM coordination · arXiv:2608.01652</p>
+          <h3>SyncPlan</h3>
+          <p>Explicit synchronisation points and adaptive correction, so a team of agents does not drift apart on long tasks.</p>
+          <dl class="finding"><dt>Failure mode addressed</dt><dd>Compounding drift: each agent conditions on its own context until the plan is unfixable.</dd></dl>
+          <div class="actions"><a href="https://youshengithub.github.io/SyncPlan/">Project page</a><a href="https://github.com/youshengithub/SyncPlan">Code</a><a href="https://arxiv.org/abs/2608.01652">arXiv</a></div>
+        </div>
+      </article>
+      <article class="violet">
+        <a class="player" href="https://youshengithub.github.io/Research-Demos/pinpoint/">
+          <img src="media/pinpoint.webp" alt="PinPoint explainer cover" width="1280" height="720" loading="lazy">
+          <span class="tag">4K · 3:12</span>
+        </a>
+        <div class="card">
+          <p class="topic">Repairing safety behaviour · IEEE TNNLS, under review</p>
           <h3>PinPoint</h3>
-          <p>Locate the weights that carry a model's safety judgement, then revise only those parameters to restore refusal behaviour.</p>
-          <dl class="finding"><dt>Two behaviours measured</dt><dd>Correct refusal on harmful requests, and over-refusal plus answer utility on benign ones.</dd></dl>
-          <div class="actions"><a href="https://github.com/youshengithub/TNNLS">Code</a></div>
+          <p>Locate the weights that carry a model's refusal behaviour, then edit only those parameters.</p>
+          <dl class="finding"><dt>Both directions measured</dt><dd>Correct refusal on harmful prompts, and over-refusal plus utility on benign ones.</dd></dl>
+          <div class="actions"><a href="https://youshengithub.github.io/Research-Demos/pinpoint/">Project page</a></div>
+        </div>
+      </article>
+      <article class="orange">
+        <a class="player" href="https://youshengithub.github.io/Research-Demos/evoduo/">
+          <img src="media/evoduo.webp" alt="EvoDuo explainer cover" width="1280" height="720" loading="lazy">
+          <span class="tag">4K · 3:12</span>
+        </a>
+        <div class="card">
+          <p class="topic">Neural architecture search · Under review</p>
+          <h3>EvoDuo</h3>
+          <p>Separates the key that decides whether an evaluation can be reused from the encoding mutation acts on.</p>
+          <dl class="finding"><dt>Exhaustive audit</dt><dd>15,625 cell encodings, 12,205 ordered execution keys, 15,625 distinct states recovered.</dd></dl>
+          <div class="actions"><a href="https://youshengithub.github.io/Research-Demos/evoduo/">Project page</a></div>
+        </div>
+      </article>
+      <article class="blue">
+        <a class="player" href="https://youshengithub.github.io/Research-Demos/nanoalign/">
+          <img src="media/nanoalign.webp" alt="NanoAlign explainer cover" width="1280" height="720" loading="lazy">
+          <span class="tag">4K · 3:12</span>
+        </a>
+        <div class="card">
+          <p class="topic">Vision-language backdoors · Under review</p>
+          <h3>NanoAlign</h3>
+          <p>Remove a CLIP backdoor with no labels and no retraining by estimating the direction the trigger pushes along.</p>
+          <dl class="finding"><dt>What is edited</dt><dd>One row of the text anchor matrix; the encoder never moves.</dd></dl>
+          <div class="actions"><a href="https://youshengithub.github.io/Research-Demos/nanoalign/">Project page</a></div>
+        </div>
+      </article>
+      <article class="teal">
+        <a class="player" href="https://youshengithub.github.io/Research-Demos/minirep/">
+          <img src="media/minirep.webp" alt="MiniRep explainer cover" width="1280" height="720" loading="lazy">
+          <span class="tag">4K · 3:12</span>
+        </a>
+        <div class="card">
+          <p class="topic">Backdoor repair · Under review</p>
+          <h3>MiniRep</h3>
+          <p>A bounded, auditable edit to a small set of down-projection matrices — and a way to prove the bound held.</p>
+          <dl class="finding"><dt>Why success rate is not enough</dt><dd>A low attack success rate can hide label reversal, so accuracy is reported per class.</dd></dl>
+          <div class="actions"><a href="https://youshengithub.github.io/Research-Demos/minirep/">Project page</a></div>
+        </div>
+      </article>
+      <article class="green">
+        <a class="player" href="https://youshengithub.github.io/Research-Demos/depoison/">
+          <img src="media/depoison.webp" alt="DePoison explainer cover" width="1280" height="720" loading="lazy">
+          <span class="tag">4K · 3:12</span>
+        </a>
+        <div class="card">
+          <p class="topic">Backdoor interpretability · CVPR submission</p>
+          <h3>DePoison</h3>
+          <p>The heads that localise a CLIP backdoor are not the heads that carry it: edit them and the attack survives.</p>
+          <dl class="finding"><dt>Three repair routes compared</dt><dd>Deletion, perturbation and low-rank repair all fail; trigger-labelled fine-tuning works.</dd></dl>
+          <div class="actions"><a href="https://youshengithub.github.io/Research-Demos/depoison/">Project page</a></div>
         </div>
       </article>
     </div>
-    <h2 style="margin-top:56px;">Under review</h2>
-    <p class="intro">Six further papers have a 4K explainer and a manuscript ready; the repositories stay private until the reviews close.</p>
-    <ul style="line-height:2;font-size:.94rem;">
-      <li><strong>GenChar</strong> — character-level robustness evaluation for clinical LLMs · IEEE JBHI</li>
-      <li><strong>EvoDuo</strong> — fitness reuse and mutation state in evolutionary NAS</li>
-      <li><strong>NanoAlign</strong> — training-free neutralisation of CLIP backdoors</li>
-      <li><strong>MiniRep</strong> — bounded parameter editing for auditable backdoor repair</li>
-      <li><strong>DePoison</strong> — weight-level repair does not remove CLIP backdoors</li>
-      <li><strong>SyncPlan</strong> — long-horizon LLM coordination · Infrared optical-flow attack</li>
-    </ul>
+    <p class="note">Five of these are still under review. Their code repositories stay private; the explainers are published here.</p>
   </main>
   <footer><div class="wrap"><span>Shen You · Research demos</span><a href="https://youshengithub.github.io/">Back to the homepage ↑</a></div></footer>
 </body>
