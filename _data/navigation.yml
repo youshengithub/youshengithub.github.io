@@ -9,6 +9,9 @@ main:
   - title: "Selected Publications"
     url: "/#-selected-publications"
 
+  - title: "Research Demos"
+    url: "/research-demos/"
+
   - title: "Honors & Awards"
     url: "/#-honors-and-awards"
 

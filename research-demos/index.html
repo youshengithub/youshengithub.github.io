@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="游珅及合作者的模型安全研究视频，涵盖语言模型、图表示学习、黑盒图像分类和安全行为修复。">
+  <meta name="theme-color" content="#101a23">
+  <title>模型安全研究 · Shen You</title>
+  <style>
+    :root { color-scheme: light; --text: #13242e; --muted: #465963; --paper: #f5f5ef; --dark: #101a23; --mint: #a4ead3; --border: #d6ddd6; --link: #176b59; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--paper); color: var(--text); font: 16px/1.65 system-ui, "Microsoft YaHei", "PingFang SC", sans-serif; }
+    a { color: inherit; text-decoration: none; }
+    a:focus-visible, video:focus-visible, button:focus-visible { outline: 3px solid #049b76; outline-offset: 4px; }
+    .wrap { width: min(1160px, calc(100% - 72px)); margin-inline: auto; }
+    .mast { background: var(--dark); color: #f8f9f4; padding-bottom: 68px; }
+    nav { min-height: 66px; display: flex; align-items: center; justify-content: space-between; gap: 16px; border-bottom: 1px solid #2d4047; }
+    nav .name { font-weight: 780; letter-spacing: .02em; }
+    nav .name span { color: #acc2bc; font-size: .84rem; margin-left: 10px; font-weight: 500; }
+    nav div { display: flex; gap: clamp(14px, 3vw, 32px); font-size: .93rem; }
+    nav div a { color: #cbdad6; }
+    nav a:hover, footer a:hover { color: var(--mint); }
+    .hero { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr); gap: 42px; align-items: center; padding-top: clamp(38px, 6vw, 79px); }
+    .hero h1 { max-width: 14ch; font-size: clamp(2.65rem, 6vw, 5rem); line-height: 1.12; letter-spacing: -.05em; margin: 0; }
+    .hero p { max-width: 35ch; color: #cddad7; font-size: clamp(1rem, 1.8vw, 1.2rem); margin: 22px 0 28px; }
+    .primary { display: inline-flex; align-items: center; gap: 16px; padding: 10px 18px; border-radius: 8px; color: #0c2521; background: var(--mint); font-weight: 730; }
+    .primary:hover { background: #c0f9e5; }
+    .visual { position: relative; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; padding: 22px; border: 1px solid #34464d; border-radius: 20px; background: repeating-linear-gradient(135deg, #1a2a32 0, #1a2a32 1px, transparent 1px, transparent 29px), #17262e; }
+    .visual a { min-height: 104px; display: flex; flex-direction: column; gap: 9px; justify-content: center; padding: 12px 13px; border-radius: 10px; border: 1px solid color-mix(in srgb, var(--key) 40%, #20343b); background: color-mix(in srgb, var(--key) 7%, #14232b); }
+    .visual a:hover { border-color: var(--key); }
+    .visual strong { color: var(--key); font-size: 1.14rem; line-height: 1.15; }
+    .visual span { color: #b8c9c7; font-size: .82rem; }
+    .blue { --key: #9ad0fa; --tint: #e7f0f9; --deep: #2d6282; --media: #1a2c45; }
+    .green { --key: #98dfbc; --tint: #e2eee5; --deep: #1c694f; --media: #142e2b; }
+    .orange { --key: #ffb781; --tint: #f7eadd; --deep: #874919; --media: #362b23; }
+    .violet { --key: #c8b8fb; --tint: #ede7f7; --deep: #5f4688; --media: #2a2344; }
+    main { padding: 53px 0 76px; }
+    main h2 { font-size: clamp(1.8rem, 3vw, 2.6rem); letter-spacing: -.035em; margin: 0; }
+    .intro { color: var(--muted); margin: 2px 0 26px; }
+    .projects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+    article { min-width: 0; border: 1px solid var(--border); border-radius: 17px; overflow: hidden; background: #fdfdf9; scroll-margin: 21px; display: flex; flex-direction: column; }
+    .player { position: relative; width: 100%; aspect-ratio: 16/9; display: grid; place-items: center; color: var(--key); background: repeating-linear-gradient(142deg, #ffffff13, #ffffff13 1px, transparent 1px, transparent 30px), var(--media); }
+    video { width: 100%; height: 100%; object-fit: contain; background: #101a23; }
+    .player strong { font-size: clamp(2.4rem, 6vw, 4.9rem); letter-spacing: -.045em; }
+    .player small { position: absolute; right: 20px; bottom: 14px; color: #eee8f7; }
+    .card { display: flex; flex: 1; flex-direction: column; padding: 21px 24px 24px; }
+    .topic { font-size: .82rem; color: var(--deep); margin: 0; font-weight: 740; }
+    h3 { font-size: clamp(1.55rem, 3vw, 2.24rem); line-height: 1.22; letter-spacing: -.04em; margin: 3px 0 11px; }
+    .card > p:not(.topic) { margin: 0 0 17px; color: var(--muted); }
+    .finding { padding: 12px 14px; margin: 0 0 22px; background: var(--tint); border-radius: 9px; }
+    .finding dt { color: var(--deep); font-weight: 750; line-height: 1.35; }
+    .finding dd { margin: 3px 0 0; font-size: .88rem; }
+    .actions { display: flex; gap: 18px; flex-wrap: wrap; margin-top: auto; padding-top: 14px; border-top: 1px solid var(--border); font-size: .89rem; font-weight: 720; }
+    .actions a { color: var(--link); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+    footer { background: var(--dark); color: #d6e3df; padding: 27px 0; }
+    footer .wrap { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; font-size: .88rem; }
+    @media (max-width: 760px) {
+      .wrap { width: calc(100% - 36px); }
+      .mast { padding-bottom: 40px; }
+      .hero { grid-template-columns: 1fr; gap: 28px; }
+      .hero h1 { max-width: 18ch; }
+      main { padding-block: 40px 50px; }
+      .projects { grid-template-columns: 1fr; gap: 17px; }
+      .card { padding-inline: 18px; }
+      .visual { padding: 13px; gap: 9px; }
+      .visual a { min-height: 82px; }
+    }
+    @media (max-width: 395px) { nav .name span { display: none; } }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+  <header class="mast">
+    <nav class="wrap" aria-label="站点导航">
+      <a class="name" href="https://youshengithub.github.io/">Shen You <span>游珅</span></a>
+      <div><a href="#projects">研究项目</a><a href="https://youshengithub.github.io/#selected-publications">论文</a></div>
+    </nav>
+    <section class="wrap hero" aria-labelledby="hero-title">
+      <div>
+        <h1 id="hero-title">模型安全的四个研究视角</h1>
+        <p>输入表达、训练数据、黑盒反馈与模型参数。通过动画示例和论文结果，了解如何评估模型的鲁棒性与修复效果。</p>
+        <a class="primary" href="#projects">查看项目视频 <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="visual" aria-label="跳转到各项目">
+        <a class="blue" href="#unibreak"><strong>UniBreak</strong><span>提示表达与安全判断</span></a>
+        <a class="green" href="#sopa"><strong>SOPA</strong><span>训练图与下游表示</span></a>
+        <a class="orange" href="#gaqa"><strong>GAQA</strong><span>黑盒反馈与查询成本</span></a>
+        <a class="violet" href="#pinpoint"><strong>PinPoint</strong><span>定位权重与局部修复</span></a>
+      </div>
+    </section>
+  </header>
+  <main class="wrap" id="projects">
+    <h2>项目与视频</h2>
+    <p class="intro">每支视频独立讲解背景、方法和评估，配有普通话旁白及中文字幕。</p>
+    <div class="projects">
+      <article class="blue" id="unibreak">
+        <div class="player">
+          <video controls playsinline preload="none" poster="unibreak.webp" aria-label="UniBreak 中文 4K 讲解">
+            <source src="https://raw.githubusercontent.com/youshengithub/Unibreak-Code/main/UniBreak-4K-extended.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="card">
+          <p class="topic">语言模型安全</p>
+          <h3>UniBreak</h3>
+          <p>在词元层面研究提示变化如何影响模型的安全判断，并区分白盒与黑盒的评估条件。</p>
+          <dl class="finding"><dt>三组白盒实验</dt><dd>论文报告相对基线的攻击成功率提升为 62.36%、57.89% 和 64.81%。</dd></dl>
+          <div class="actions"><a href="https://github.com/youshengithub/Unibreak-Code">代码仓库</a><a href="https://doi.org/10.1109/TEVC.2026.3656951">论文 DOI</a></div>
+        </div>
+      </article>
+      <article class="green" id="sopa">
+        <div class="player">
+          <video controls playsinline preload="none" poster="sopa.webp" aria-label="SOPA 中文 4K 讲解">
+            <source src="https://raw.githubusercontent.com/youshengithub/SOPA-Code/main/SOPA-4K-extended.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="card">
+          <p class="topic">图表示学习</p>
+          <h3>SOPA</h3>
+          <p>用双层视角研究训练图的结构和节点属性发生变化后，影响怎样传到自监督表示和下游分类。</p>
+          <dl class="finding"><dt>两种训练图变化</dt><dd>论文报告在仅结构和结构加属性的实验中，节点分类准确率相对已有方法平均降低 3% 和 4.5%。</dd></dl>
+          <div class="actions"><a href="https://github.com/youshengithub/SOPA-Code">代码仓库</a><a href="https://doi.org/10.1109/TEVC.2025.3586128">论文 DOI</a></div>
+        </div>
+      </article>
+      <article class="orange" id="gaqa">
+        <div class="player">
+          <video controls playsinline preload="none" poster="gaqa.webp" aria-label="GAQA 中文 4K 讲解">
+            <source src="https://raw.githubusercontent.com/youshengithub/GAQA-Code/main/GAQA-4K-extended.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="card">
+          <p class="topic">黑盒图像分类</p>
+          <h3>GAQA</h3>
+          <p>用多目标方法评估图像分类模型的鲁棒性，同时衡量扰动幅度、分类变化和查询成本。</p>
+          <dl class="finding"><dt>平均降幅与最高降幅</dt><dd>相应实验报告无防御模型平均少用 52.95% 的查询，有防御模型的查询降幅最高为 70.92%。</dd></dl>
+          <div class="actions"><a href="https://github.com/youshengithub/GAQA-Code">代码仓库</a><a href="https://doi.org/10.1109/TEVC.2022.3231460">论文 DOI</a></div>
+        </div>
+      </article>
+      <article class="violet" id="pinpoint">
+        <div class="player" aria-label="PinPoint 标题卡">
+          <strong>PinPoint</strong>
+          <small>定位与修复</small>
+        </div>
+        <div class="card">
+          <p class="topic">模型安全行为修复</p>
+          <h3>PinPoint</h3>
+          <p>用临时更新定位影响安全判断的权重，再通过局部参数更新修复模型的拒绝和回答行为。</p>
+          <dl class="finding"><dt>分别评估两类行为</dt><dd>在有害请求上看正确拒绝，在正常请求上看误拒和回答效用。</dd></dl>
+          <div class="actions"><a href="https://github.com/youshengithub/TNNLS">项目仓库（需访问权限）</a></div>
+        </div>
+      </article>
+    </div>
+  </main>
+  <footer><div class="wrap"><span>Shen You · Research demos</span><a href="https://youshengithub.github.io/">返回个人主页 ↑</a></div></footer>
+</body>
+</html>
