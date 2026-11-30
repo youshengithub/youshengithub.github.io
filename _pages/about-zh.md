@@ -23,7 +23,7 @@ author_profile: true
 
 # 📝 Selected Publications
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE TEVC 2026</div><img src='images/unibreak.png' alt="UniBreak" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE TEVC 2026</div><img src='/images/unibreak.png' alt="UniBreak" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **UniBreak: A Unified Evolutionary Token-Level Jailbreaking Framework for Large Language Models**
@@ -38,7 +38,7 @@ A unified evolutionary token-level jailbreaking framework that reveals LLM vulne
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE TEVC 2025</div><img src='images/sopa.png' alt="SOPA" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE TEVC 2025</div><img src='/images/sopa.png' alt="SOPA" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **SOPA: Sensitivity-Oriented Poisoning Attack for Self-Supervised Graph Embedding Model via Bilevel Evolutionary Optimization**
@@ -53,7 +53,7 @@ A sensitivity-oriented poisoning attack on self-supervised graph embedding model
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE TEVC 2022</div><img src='images/queryeff.png' alt="Query-efficient" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE TEVC 2022</div><img src='/images/queryeff.png' alt="Query-efficient" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **Query-Efficient Generation of Adversarial Examples for Defensive DNNs via Multi-Objective Optimization**
@@ -124,7 +124,8 @@ A query-efficient black-box adversarial attack against defensive DNNs via multi-
 全部讲解视频汇总在 [研究演示](https://youshengithub.github.io/research-demos/)。
 
 # 🎖 荣誉与奖励
-- *2025* &nbsp; **CityU Research Tuition Scholarship**，香港城市大学（前 5%）
+- *2026* &nbsp; **CityU Research Tuition Scholarship**，香港城市大学（前 5%）
+- *2025* &nbsp; **CityU Research Tuition Scholarship**，香港城市大学（前 8%）
 - *2023.11* &nbsp; **研究生国家奖学金**，中国（前 4%）🏆
 - *2023.11* &nbsp; **四川省优秀毕业生**（前 4%）
 - *2023.11* &nbsp; 电子科技大学研究生一等学业奖学金（前 7%）× 2
