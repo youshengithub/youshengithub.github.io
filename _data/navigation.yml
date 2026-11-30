@@ -23,3 +23,6 @@ main:
 
   - title: "Services"
     url: "/#-academic-services"
+
+  - title: "中文"
+    url: "/zh/"

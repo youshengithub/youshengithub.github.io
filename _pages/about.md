@@ -10,6 +10,9 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
+<p align="right"><strong>English</strong> · <a href="/zh/" hreflang="zh-Hans">中文</a></p>
+
+
 I am a PhD student (full scholarship) in the Department of Computer Science at [City University of Hong Kong (CityU)](https://www.cs.cityu.edu.hk/), supervised by [Prof. Ka-Chun Wong](https://www.cs.cityu.edu.hk/~kc.w/). Prior to this, I received my M.S. degree (Rank 1/232) from the [University of Electronic Science and Technology of China (UESTC)](https://www.uestc.edu.cn/), and my B.E. degree from [Southwest Jiaotong University (SWJTU)](https://www.swjtu.edu.cn/).
 
 My research interests include **Adversarial Machine Learning**, **AI Security**, and **Evolutionary Computation**, with a focus on adversarial attacks/defenses for DNNs and LLMs, graph model poisoning, and evolutionary optimization.
@@ -108,15 +111,16 @@ A query-efficient black-box adversarial attack against defensive DNNs via multi-
 
 # 🎬 Research Demos
 
-以下工作各有独立项目主页：4K 中文讲解（普通话旁白 + 中文字幕）或论文全文，配方法说明与代码。
+Each project has its own page: a 4K explainer (Mandarin or English narration) or the paper, with the method and the code.
 
-- **[UniBreak](https://youshengithub.github.io/Unibreak-Code/)** — 进化式 Token 级越狱框架 · IEEE TEVC 2026
-- **[SOPA](https://youshengithub.github.io/SOPA-Code/)** — 自监督图嵌入的双层进化投毒 · IEEE TEVC 2025
-- **[GAQA](https://youshengithub.github.io/GAQA-Code/)** — 防御型 DNN 的多目标高效查询攻击 · IEEE TEVC 2023
-- **[GenChar](https://youshengithub.github.io/GenChar-Code/)** — 医疗大模型的字符级扰动鲁棒性评估 · IEEE JBHI（在审）
-- **PinPoint** — 参数定位与局部修复的越狱防御 · IEEE TNNLS（在审，仓库私有）
+- **[UniBreak](https://youshengithub.github.io/Unibreak-Code/)** — evolutionary token-level jailbreaking · IEEE TEVC 2026
+- **[SOPA](https://youshengithub.github.io/SOPA-Code/)** — bilevel evolutionary poisoning of self-supervised graph embeddings · IEEE TEVC 2025
+- **[GAQA](https://youshengithub.github.io/GAQA-Code/)** — query-efficient multiobjective attack on defensive DNNs · IEEE TEVC 2023
+- **[GenChar](https://youshengithub.github.io/GenChar-Code/)** — character-level robustness evaluation for clinical LLMs · IEEE JBHI (under review)
+- **PinPoint** — parameter localisation and repair for jailbreak defence · IEEE TNNLS (under review)
+- **EvoDuo**, **NanoAlign**, **MiniRep**, **DePoison**, **SyncPlan**, **Infrared Optical Flow** — under review; papers and code are private for now.
 
-全部演示视频也汇总在 [Research Demos](https://youshengithub.github.io/research-demos/)。
+All explainers are collected in [Research Demos](https://youshengithub.github.io/research-demos/).
 
 # 🎖 Honors and Awards
 - *2025* &nbsp; **CityU Research Tuition Scholarship**, City University of Hong Kong (top < 8%)

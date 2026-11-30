@@ -1,12 +1,11 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="游珅及合作者的模型安全研究：每篇论文一个项目主页，含 4K 中文讲解、论文 PDF 与方法说明。">
-  <meta name="theme-color" content="#101a23">
-  <title>模型安全研究 · Shen You</title>
-  <style>
+  <meta name="description" content="Research demos: one project page per paper, with a 4K explainer, the paper and the code.">
+  <title>Research Demos · Shen You</title>
+<style>
     :root { color-scheme: light; --text: #13242e; --muted: #465963; --paper: #f5f5ef; --dark: #101a23; --mint: #a4ead3; --border: #d6ddd6; --link: #176b59; }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
@@ -71,82 +70,92 @@
 </head>
 <body>
   <header class="mast">
-    <nav class="wrap" aria-label="站点导航">
+    <nav class="wrap" aria-label="Site navigation">
       <a class="name" href="https://youshengithub.github.io/">Shen You <span>游珅</span></a>
-      <div><a href="#projects">研究项目</a><a href="https://youshengithub.github.io/#selected-publications">论文</a></div>
+      <div><a href="zh.html" hreflang="zh-Hans">中文</a><a href="#projects">Projects</a><a href="https://youshengithub.github.io/#selected-publications">Papers</a></div>
     </nav>
     <section class="wrap hero" aria-labelledby="hero-title">
       <div>
-        <h1 id="hero-title">模型安全的四个研究视角</h1>
-        <p>输入表达、训练数据、黑盒反馈与模型参数。每个项目一个独立主页：4K 中文讲解、论文原文与方法说明。</p>
-        <a class="primary" href="#projects">进入项目主页 <span aria-hidden="true">↓</span></a>
+        <h1 id="hero-title">Four angles on model security</h1>
+        <p>Prompt surface, training data, black-box feedback and model parameters. Each project has its own page: a 4K explainer, the paper and the code.</p>
+        <a class="primary" href="#projects">Browse the projects <span aria-hidden="true">↓</span></a>
       </div>
-      <div class="visual" aria-label="跳转到各项目">
-        <a class="blue" href="#unibreak"><strong>UniBreak</strong><span>提示表达与安全判断</span></a>
-        <a class="green" href="#sopa"><strong>SOPA</strong><span>训练图与下游表示</span></a>
-        <a class="orange" href="#gaqa"><strong>GAQA</strong><span>黑盒反馈与查询成本</span></a>
-        <a class="violet" href="#pinpoint"><strong>PinPoint</strong><span>定位权重与局部修复</span></a>
+      <div class="visual" aria-label="Jump to a project">
+        <a class="blue" href="#unibreak"><strong>UniBreak</strong><span>prompt surface and safety</span></a>
+        <a class="green" href="#sopa"><strong>SOPA</strong><span>training graph and representation</span></a>
+        <a class="orange" href="#gaqa"><strong>GAQA</strong><span>black-box feedback and query cost</span></a>
+        <a class="violet" href="#pinpoint"><strong>PinPoint</strong><span>locating weights and repairing them</span></a>
       </div>
     </section>
   </header>
   <main class="wrap" id="projects">
-    <h2>项目主页</h2>
-    <p class="intro">每支视频独立讲解背景、方法和评估，配有普通话旁白及中文字幕；配套论文 PDF 与代码在同页可查。</p>
+    <h2>Project pages</h2>
+    <p class="intro">Each explainer covers the background, the method and the evaluation on its own; the paper and the code sit on the same page.</p>
     <div class="projects">
       <article class="blue" id="unibreak">
-        <a class="player" href="https://youshengithub.github.io/Unibreak-Code/" aria-label="进入 UniBreak 项目主页">
-          <img src="unibreak.webp" alt="UniBreak 讲解视频封面" width="1280" height="720" loading="lazy">
-          <span class="tag">4K · 3:09</span>
+        <a class="player" href="https://youshengithub.github.io/Unibreak-Code/">
+          <img src="unibreak.webp" alt="UniBreak explainer cover" width="1280" height="720" loading="lazy">
+          <span class="tag">4K · 3:12</span>
         </a>
         <div class="card">
-          <p class="topic">语言模型安全</p>
+          <p class="topic">Language model safety</p>
           <h3>UniBreak</h3>
-          <p>在词元层面研究提示变化如何影响模型的安全判断，并区分白盒与黑盒的评估条件。</p>
-          <dl class="finding"><dt>三组白盒实验</dt><dd>论文报告相对基线的攻击成功率提升为 62.36%、57.89% 和 64.81%。</dd></dl>
-          <div class="actions"><a href="https://youshengithub.github.io/Unibreak-Code/">项目主页</a><a href="https://github.com/youshengithub/Unibreak-Code">代码仓库</a><a href="https://doi.org/10.1109/TEVC.2026.3656951">论文 DOI</a></div>
+          <p>How changes in the prompt surface affect a model's safety judgement, evaluated under both white-box and black-box access.</p>
+          <dl class="finding"><dt>Three white-box settings</dt><dd>The paper reports attack-success gains of 62.36%, 57.89% and 64.81% over the baselines.</dd></dl>
+          <div class="actions"><a href="https://youshengithub.github.io/Unibreak-Code/">Project page</a><a href="https://github.com/youshengithub/Unibreak-Code">Code</a><a href="https://doi.org/10.1109/TEVC.2026.3656951">DOI</a></div>
         </div>
       </article>
       <article class="green" id="sopa">
-        <a class="player" href="https://youshengithub.github.io/SOPA-Code/" aria-label="进入 SOPA 项目主页">
-          <img src="sopa.webp" alt="SOPA 讲解视频封面" width="1280" height="720" loading="lazy">
-          <span class="tag">4K · 3:09</span>
+        <a class="player" href="https://youshengithub.github.io/SOPA-Code/">
+          <img src="sopa.webp" alt="SOPA explainer cover" width="1280" height="720" loading="lazy">
+          <span class="tag">4K · 3:12</span>
         </a>
         <div class="card">
-          <p class="topic">图表示学习</p>
+          <p class="topic">Graph representation learning</p>
           <h3>SOPA</h3>
-          <p>用双层视角研究训练图的结构和节点属性发生变化后，影响怎样传到自监督表示和下游分类。</p>
-          <dl class="finding"><dt>两种训练图变化</dt><dd>论文报告在仅结构和结构加属性的实验中，节点分类准确率相对已有方法平均降低 3% 和 4.5%。</dd></dl>
-          <div class="actions"><a href="https://youshengithub.github.io/SOPA-Code/">项目主页</a><a href="https://github.com/youshengithub/SOPA-Code">代码仓库</a><a href="https://doi.org/10.1109/TEVC.2025.3586128">论文 DOI</a></div>
+          <p>A bilevel view of how changes to the training graph reach the self-supervised representation and the downstream classifier.</p>
+          <dl class="finding"><dt>Two kinds of graph change</dt><dd>Node-classification accuracy drops by 3% and 4.5% on average against existing methods, on structure-only and structure-plus-attribute settings.</dd></dl>
+          <div class="actions"><a href="https://youshengithub.github.io/SOPA-Code/">Project page</a><a href="https://github.com/youshengithub/SOPA-Code">Code</a><a href="https://doi.org/10.1109/TEVC.2025.3586128">DOI</a></div>
         </div>
       </article>
       <article class="orange" id="gaqa">
-        <a class="player" href="https://youshengithub.github.io/GAQA-Code/" aria-label="进入 GAQA 项目主页">
-          <img src="gaqa.webp" alt="GAQA 讲解视频封面" width="1280" height="720" loading="lazy">
-          <span class="tag">4K · 3:09</span>
+        <a class="player" href="https://youshengithub.github.io/GAQA-Code/">
+          <img src="gaqa.webp" alt="GAQA explainer cover" width="1280" height="720" loading="lazy">
+          <span class="tag">4K · 3:12</span>
         </a>
         <div class="card">
-          <p class="topic">黑盒图像分类</p>
+          <p class="topic">Black-box image classification</p>
           <h3>GAQA</h3>
-          <p>用多目标方法评估图像分类模型的鲁棒性，同时衡量扰动幅度、分类变化和查询成本。</p>
-          <dl class="finding"><dt>平均降幅与最高降幅</dt><dd>相应实验报告无防御模型平均少用 52.95% 的查询，有防御模型的查询降幅最高为 70.92%。</dd></dl>
-          <div class="actions"><a href="https://youshengithub.github.io/GAQA-Code/">项目主页</a><a href="https://github.com/youshengithub/GAQA-Code">代码仓库</a><a href="https://doi.org/10.1109/TEVC.2022.3231460">论文 DOI</a></div>
+          <p>A multiobjective way to probe image classifiers, measuring perturbation size, label change and query cost at the same time.</p>
+          <dl class="finding"><dt>Average and best-case savings</dt><dd>The reported runs use 52.95% fewer queries on undefended models and up to 70.92% fewer on defended ones.</dd></dl>
+          <div class="actions"><a href="https://youshengithub.github.io/GAQA-Code/">Project page</a><a href="https://github.com/youshengithub/GAQA-Code">Code</a><a href="https://doi.org/10.1109/TEVC.2022.3231460">DOI</a></div>
         </div>
       </article>
       <article class="violet" id="pinpoint">
-        <div class="player" aria-label="PinPoint 讲解视频封面">
-          <img src="pinpoint.webp" alt="PinPoint 讲解视频封面" width="1280" height="720" loading="lazy">
-          <span class="tag">4K · 2:43</span>
+        <div class="player">
+          <img src="pinpoint.webp" alt="PinPoint explainer cover" width="1280" height="720" loading="lazy">
+          <span class="tag">4K · 3:12</span>
         </div>
         <div class="card">
-          <p class="topic">模型安全行为修复</p>
+          <p class="topic">Repairing safety behaviour</p>
           <h3>PinPoint</h3>
-          <p>用临时更新定位影响安全判断的权重，再通过局部参数更新修复模型的拒绝和回答行为。</p>
-          <dl class="finding"><dt>分别评估两类行为</dt><dd>在有害请求上看正确拒绝，在正常请求上看误拒和回答效用。</dd></dl>
-          <div class="actions"><a href="https://github.com/youshengithub/TNNLS">项目仓库（需访问权限）</a></div>
+          <p>Locate the weights that carry a model's safety judgement, then revise only those parameters to restore refusal behaviour.</p>
+          <dl class="finding"><dt>Two behaviours measured</dt><dd>Correct refusal on harmful requests, and over-refusal plus answer utility on benign ones.</dd></dl>
+          <div class="actions"><a href="https://github.com/youshengithub/TNNLS">Code</a></div>
         </div>
       </article>
     </div>
+    <h2 style="margin-top:56px;">Under review</h2>
+    <p class="intro">Six further papers have a 4K explainer and a manuscript ready; the repositories stay private until the reviews close.</p>
+    <ul style="line-height:2;font-size:.94rem;">
+      <li><strong>GenChar</strong> — character-level robustness evaluation for clinical LLMs · IEEE JBHI</li>
+      <li><strong>EvoDuo</strong> — fitness reuse and mutation state in evolutionary NAS</li>
+      <li><strong>NanoAlign</strong> — training-free neutralisation of CLIP backdoors</li>
+      <li><strong>MiniRep</strong> — bounded parameter editing for auditable backdoor repair</li>
+      <li><strong>DePoison</strong> — weight-level repair does not remove CLIP backdoors</li>
+      <li><strong>SyncPlan</strong> — long-horizon LLM coordination · Infrared optical-flow attack</li>
+    </ul>
   </main>
-  <footer><div class="wrap"><span>Shen You · Research demos</span><a href="https://youshengithub.github.io/">返回个人主页 ↑</a></div></footer>
+  <footer><div class="wrap"><span>Shen You · Research demos</span><a href="https://youshengithub.github.io/">Back to the homepage ↑</a></div></footer>
 </body>
 </html>
