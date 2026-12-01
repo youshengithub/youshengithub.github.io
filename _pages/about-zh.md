@@ -25,6 +25,21 @@ author_profile: true
 
 # 📝 Selected Publications
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='/images/syncplan.png' alt="SyncPlan" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**SyncPlan: Long-Horizon LLM Coordination with Explicit Synchronization and Adaptive Correction**
+
+**Shen You**, Xiaoming Zhu, Weining Weng, Hefei Mei, Weixuan Wang, Zhongshen Li, Zeji Li, Ye-Wen Wang, Zijun Liao, Juchao Zhuo, Yang Wei, Fuhao Qiu, Siqin Li, Zhenjie Lian, Danei Gong, Junkai Ji, Xiangtao Li, Qiuzhen Lin, Liang Wang, Ka-Chun Wong
+
+<span style="color:#8c1a1a">**Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)**</span>, 2027
+
+[\[Paper\]](https://arxiv.org/abs/2608.01652) [\[Project Page\]](https://youshengithub.github.io/SyncPlan/)
+
+A plan-execute-correct framework for long-horizon multi-agent coordination through explicit synchronization and adaptive correction.
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE TEVC 2026</div><img src='/images/unibreak.png' alt="UniBreak" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -32,7 +47,7 @@ author_profile: true
 
 **Shen You**, Wei Jiang, Hefei Mei, Danei Gong, Zhongshen Li, Jixiang Yu, Junkai Ji, Qiuzhen Lin, Xiangtao Li, Ka-Chun Wong
 
-*IEEE Transactions on Evolutionary Computation* (Special Issue), SCI Q1, 2026
+<span style="color:#8c1a1a">**IEEE Transactions on Evolutionary Computation**</span> (Special Issue), SCI Q1, 2026
 
 [\[Paper\]](https://ieeexplore.ieee.org/document/10855453) [\[Google Scholar\]](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Ok_jDvgAAAAJ&citation_for_view=Ok_jDvgAAAAJ:eQOLeE2rZwMC) [\[Project Page\]](https://youshengithub.github.io/Unibreak-Code/)
 
@@ -47,7 +62,7 @@ A unified evolutionary token-level jailbreaking framework that reveals LLM vulne
 
 **Shen You**, Kai Zhou, Zhongshen Li, Kay Chen Tan, Qiuzhen Lin, Xiangtao Li, Ka-Chun Wong
 
-*IEEE Transactions on Evolutionary Computation*, Vol. 30, No. 3, pp. 1108–1122, SCI Q1, 2025
+<span style="color:#8c1a1a">**IEEE Transactions on Evolutionary Computation**</span>, Vol. 30, No. 3, pp. 1108–1122, SCI Q1, 2025
 
 [\[Paper\]](https://ieeexplore.ieee.org/document/10684800) [\[Google Scholar\]](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Ok_jDvgAAAAJ&citation_for_view=Ok_jDvgAAAAJ:zYLM7Y9cAGgC) [\[Project Page\]](https://youshengithub.github.io/SOPA-Code/)
 
@@ -62,7 +77,7 @@ A sensitivity-oriented poisoning attack on self-supervised graph embedding model
 
 Wei Jiang, **Shen You**, Jinyu Zhan, Xupeng Wang, Hong Lei, Deepak Adhikari
 
-*IEEE Transactions on Evolutionary Computation*, Vol. 27, No. 4, pp. 832–847, SCI Q1, 2022 &nbsp; <span style="color:green">*(Student First Author)*</span>
+<span style="color:#8c1a1a">**IEEE Transactions on Evolutionary Computation**</span>, Vol. 27, No. 4, pp. 832–847, SCI Q1, 2022 &nbsp; <span style="color:green">*(Student First Author)*</span>
 
 [\[Paper\]](https://ieeexplore.ieee.org/document/9988479) [\[Google Scholar\]](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Ok_jDvgAAAAJ&citation_for_view=Ok_jDvgAAAAJ:u-x6o8ySG0sC) [\[Project Page\]](https://youshengithub.github.io/GAQA-Code/)
 
@@ -70,56 +85,41 @@ A query-efficient black-box adversarial attack against defensive DNNs via multi-
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='/images/syncplan.png' alt="SyncPlan" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-**SyncPlan: Long-Horizon LLM Coordination with Explicit Synchronization and Adaptive Correction**
-
-**Shen You**, Xiaoming Zhu, Weining Weng, Hefei Mei, Weixuan Wang, Zhongshen Li, Zeji Li, Ye-Wen Wang, Zijun Liao, Juchao Zhuo, Yang Wei, Fuhao Qiu, Siqin Li, Zhenjie Lian, Danei Gong, Junkai Ji, Xiangtao Li, Qiuzhen Lin, Liang Wang, Ka-Chun Wong
-
-*Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)*, 2027
-
-[\[Paper\]](https://arxiv.org/abs/2608.01652) [\[Project Page\]](https://youshengithub.github.io/SyncPlan/)
-
-A plan-execute-correct framework for long-horizon multi-agent coordination through explicit synchronization and adaptive correction.
-</div>
-</div>
-
 **Other Publications**
+
+- PhysFD: Synthesizing Signals from Physics for Fault Diagnosis Foundation Models \
+  Zejie Li, Minxuan Hu, Linfeng He, Lucas Qingyang Fang, **Shen You**, Zhongshen Li, Luyang Cai, Pengxu Zhu, Liang Xu, Wenxin Zhang, Junkai Ji, Ka-Chun Wong \
+  <span style="color:#8c1a1a">**AAAI 2027**</span>，2026
 
 - SeRadar⁺: A Systematic Framework for Secondary Reflections-Enhanced mmWave Human Sensing \
   D Gong, N Zheng, Q Xu, **S You**, B Xie, J Xiong, S Wang, Y Fang, Z Yin \
-  *IEEE Transactions on Mobile Computing*, 2026 \
+  <span style="color:#8c1a1a">**IEEE Transactions on Mobile Computing**</span>, 2026 \
   \[[Google Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Ok_jDvgAAAAJ&citation_for_view=Ok_jDvgAAAAJ:UebtZRa9Y70C)\]
 
 - Gero-LLM: A Multimodal Large Language Model for Geroprotector Discovery via Cross-Modal Differentiated Mutual Learning \
   Z Li, J Yu, **S You**, D Gong, J Liu, L Cai, Q Lin, X Li, KC Wong \
-  *IEEE Journal of Biomedical and Health Informatics*, 2026 \
+  <span style="color:#8c1a1a">**IEEE Journal of Biomedical and Health Informatics**</span>, 2026 \
   \[[Google Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Ok_jDvgAAAAJ&citation_for_view=Ok_jDvgAAAAJ:LkGwnXOMwfcC)\]
 
 - METRON: Metabolic Dynamic Perception Kolmogorov-Arnold Network for Biological Age Estimation \
   Z Li, J Yu, **S You**, H Liu, L Cai, Y Deng, L Wei, J Ji, Q Lin, X Li, KC Wong \
-  *IEEE Transactions on Computational Biology and Bioinformatics*, 2026 \
+  <span style="color:#8c1a1a">**IEEE Transactions on Computational Biology and Bioinformatics**</span>, 2026 \
   \[[Google Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Ok_jDvgAAAAJ&citation_for_view=Ok_jDvgAAAAJ:_FxGoFyzp5QC)\]
 
 - VeAttack: Downstream-Agnostic Vision Encoder Attack against Large Vision Language Models \
   H Mei, Z Wang, **S You**, M Dong, C Xu \
-  *International Conference on Learning Representations (ICLR)*, 2026 \
+  <span style="color:#8c1a1a">**International Conference on Learning Representations (ICLR)**</span>, 2026 \
   \[[Google Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Ok_jDvgAAAAJ&citation_for_view=Ok_jDvgAAAAJ:Y0pCki6q_DkC)\]
-
-- Elucidating Spatiotemporal Chromatin Dynamics with Multi-Stage Differential Variations from Hi-C \
-  Z Li, J Yu, **S You**, L Wei, Q Lin, X Li, KC Wong \
-  *Knowledge-Based Systems* 317, 113516, 2025 \
-  \[[Google Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Ok_jDvgAAAAJ&citation_for_view=Ok_jDvgAAAAJ:qjMakFHDy7sC)\]
 
 - Physically Real-time Infrared Attack against Optical Flow Estimation Networks \
   **Shen You**, Wei Jiang, Jiarui Liu, Yijian Ye, Qiuzhen Lin, Xiangtao Li, Ka-Chun Wong \
-  *arXiv preprint arXiv:2607.26651*, 2026 \
+  <span style="color:#8c1a1a">**arXiv preprint arXiv:2607.26651**</span>, 2026 \
   \[[arXiv](https://arxiv.org/abs/2607.26651)\]
 
-- PhysFD: Synthesizing Signals from Physics for Fault Diagnosis Foundation Models \
-  Zejie Li, Minxuan Hu, Linfeng He, Lucas Qingyang Fang, **Shen You**, Zhongshen Li, Luyang Cai, Pengxu Zhu, Liang Xu, Wenxin Zhang, Junkai Ji, Ka-Chun Wong \
-  *AAAI 2027*，2026
+- Elucidating Spatiotemporal Chromatin Dynamics with Multi-Stage Differential Variations from Hi-C \
+  Z Li, J Yu, **S You**, L Wei, Q Lin, X Li, KC Wong \
+  <span style="color:#8c1a1a">**Knowledge-Based Systems**</span> 317, 113516, 2025 \
+  \[[Google Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Ok_jDvgAAAAJ&citation_for_view=Ok_jDvgAAAAJ:qjMakFHDy7sC)\]
 
 # 🎖 荣誉与奖励
 - *2026* &nbsp; **CityU Research Tuition Scholarship**，香港城市大学（前 5%）
