@@ -74,6 +74,21 @@ A query-efficient black-box adversarial attack against defensive DNNs via multi-
 </div>
 </div>
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/syncplan.png' alt="SyncPlan" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**SyncPlan: Long-Horizon LLM Coordination with Explicit Synchronization and Adaptive Correction**
+
+**Shen You**, Xiaoming Zhu, Weining Weng, Hefei Mei, Weixuan Wang, Zhongshen Li, Zeji Li, Ye-Wen Wang, Zijun Liao, Juchao Zhuo, Yang Wei, Fuhao Qiu, Siqin Li, Zhenjie Lian, Danei Gong, Junkai Ji, Xiangtao Li, Qiuzhen Lin, Liang Wang, Ka-Chun Wong
+
+*Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)*, 2027
+
+[\[Paper\]](https://arxiv.org/abs/2608.01652) [\[Project Page\]](https://youshengithub.github.io/SyncPlan/)
+
+A plan-execute-correct framework for long-horizon multi-agent coordination through explicit synchronization and adaptive correction.
+</div>
+</div>
+
 **Other Publications**
 
 - SeRadar⁺: A Systematic Framework for Secondary Reflections-Enhanced mmWave Human Sensing \
@@ -105,11 +120,6 @@ A query-efficient black-box adversarial attack against defensive DNNs via multi-
   **Shen You**, Wei Jiang, Jiarui Liu, Yijian Ye, Qiuzhen Lin, Xiangtao Li, Ka-Chun Wong \
   *arXiv preprint arXiv:2607.26651*, 2026 \
   \[[arXiv](https://arxiv.org/abs/2607.26651)\]
-
-- SyncPlan: Long-Horizon LLM Coordination with Explicit Synchronization and Adaptive Correction \
-  **Shen You**, Xiaoming Zhu, Weining Weng, Hefei Mei, ..., Ka-Chun Wong \
-  *AAAI 2027*, 2026 \
-  \[[arXiv](https://arxiv.org/abs/2608.01652)\]
 
 - PhysFD: Synthesizing Signals from Physics for Fault Diagnosis Foundation Models \
   Zejie Li, Minxuan Hu, Linfeng He, Lucas Qingyang Fang, **Shen You**, Zhongshen Li, Luyang Cai, Pengxu Zhu, Liang Xu, Wenxin Zhang, Junkai Ji, Ka-Chun Wong \
