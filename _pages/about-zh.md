@@ -122,13 +122,13 @@ A query-efficient black-box adversarial attack against defensive DNNs via multi-
   \[[Google Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Ok_jDvgAAAAJ&citation_for_view=Ok_jDvgAAAAJ:qjMakFHDy7sC)\]
 
 # 🎖 荣誉与奖励
-- *2026* &nbsp; **CityU Research Tuition Scholarship**，香港城市大学（前 5%）
-- *2025* &nbsp; **CityU Research Tuition Scholarship**，香港城市大学（前 8%）
-- *2023.11* &nbsp; **研究生国家奖学金**，中国（前 4%）🏆
-- *2023.11* &nbsp; **四川省优秀毕业生**（前 4%）
-- *2023.11* &nbsp; 电子科技大学研究生一等学业奖学金（前 7%）× 2
-- *2020.10* &nbsp; **全国大学生数学建模竞赛一等奖** × 2（前 8%）🥇
-- *2019.06* &nbsp; **五一数学建模竞赛一等奖**（前 5%）🥇
+- *2026* &nbsp; **CityU Research Tuition Scholarship**，香港城市大学（<span style="color:#8c1a1a">**前 5%**</span>）
+- *2025* &nbsp; **CityU Research Tuition Scholarship**，香港城市大学（<span style="color:#8c1a1a">**前 8%**</span>）
+- *2023.11* &nbsp; **研究生国家奖学金**，中国（<span style="color:#8c1a1a">**前 4%**</span>）🏆
+- *2023.11* &nbsp; **四川省优秀毕业生**（<span style="color:#8c1a1a">**前 4%**</span>）
+- *2023.11* &nbsp; 电子科技大学研究生一等学业奖学金（<span style="color:#8c1a1a">**前 7%**</span>）× 2
+- *2020.10* &nbsp; **全国大学生数学建模竞赛一等奖** × 2（<span style="color:#8c1a1a">**前 8%**</span>）🥇
+- *2019.06* &nbsp; **五一数学建模竞赛一等奖**（<span style="color:#8c1a1a">**前 5%**</span>）🥇
 
 # 📖 教育经历
 - *2024.09 – 2028.06（预计）* &nbsp; **博士**，计算机科学，香港城市大学，GPA 3.85/4.3

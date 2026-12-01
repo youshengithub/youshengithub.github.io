@@ -126,13 +126,13 @@ A query-efficient black-box adversarial attack against defensive DNNs via multi-
   \[[Google Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Ok_jDvgAAAAJ&citation_for_view=Ok_jDvgAAAAJ:qjMakFHDy7sC)\]
 
 # 🎖 Honors and Awards
-- *2026* &nbsp; **CityU Research Tuition Scholarship**, City University of Hong Kong (top < 5%)
-- *2025* &nbsp; **CityU Research Tuition Scholarship**, City University of Hong Kong (top < 8%)
-- *2023.11* &nbsp; **National Scholarship for Graduate Students**, China (top 4%) 🏆
-- *2023.11* &nbsp; **Outstanding Graduate**, Sichuan Province (top 4%)
-- *2023.11* &nbsp; First-Class Scholarship for Graduate Students, UESTC (top 7%) × 2
-- *2020.10* &nbsp; **First Prize**, National College Student Mathematical Modeling Competition × 2 (top 8%) 🥇
-- *2019.06* &nbsp; **First Prize**, May 1st Mathematical Modeling Competition (top 5%) 🥇
+- *2026* &nbsp; **CityU Research Tuition Scholarship**, City University of Hong Kong (<span style="color:#8c1a1a">**top < 5%**</span>)
+- *2025* &nbsp; **CityU Research Tuition Scholarship**, City University of Hong Kong (<span style="color:#8c1a1a">**top < 8%**</span>)
+- *2023.11* &nbsp; **National Scholarship for Graduate Students**, China (<span style="color:#8c1a1a">**top 4%**</span>) 🏆
+- *2023.11* &nbsp; **Outstanding Graduate**, Sichuan Province (<span style="color:#8c1a1a">**top 4%**</span>)
+- *2023.11* &nbsp; First-Class Scholarship for Graduate Students, UESTC (<span style="color:#8c1a1a">**top 7%**</span>) × 2
+- *2020.10* &nbsp; **First Prize**, National College Student Mathematical Modeling Competition (<span style="color:#8c1a1a">**top 8%**</span>) × 2 🥇
+- *2019.06* &nbsp; **First Prize**, May 1st Mathematical Modeling Competition (<span style="color:#8c1a1a">**top 5%**</span>) 🥇
 
 # 📖 Educations
 - *2024.09 – 2028.06 (expected)* &nbsp; **Ph.D.** in Computer Science, City University of Hong Kong, GPA: 3.85/4.3
