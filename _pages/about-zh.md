@@ -14,6 +14,8 @@ author_profile: true
 研究方向为**对抗机器学习**、**AI 安全**与**进化计算**，关注 DNN 与大模型的对抗攻击与防御、图模型投毒，以及进化优化。
 
 # 🔥 最新动态
+- *2026*：&nbsp;🎉 论文 **SyncPlan** 被 **AAAI 2027** 录用！
+- *2026*：&nbsp;🎉 论文 **PhysFD** 被 **AAAI 2027** 录用！
 - *2026*：&nbsp;🎉 论文 **VeAttack** 被 **ICLR 2026** 录用！
 - *2026*：&nbsp;🎉 论文 **SeRadar⁺** 发表于 **IEEE TMC**（SCI Q1）！
 - *2026.01*：&nbsp;🎉 论文 **UniBreak** 被 **IEEE TEVC**（专刊，SCI Q1）录用！

@@ -18,6 +18,8 @@ I am a PhD student (full scholarship) in the Department of Computer Science at [
 My research interests include **Adversarial Machine Learning**, **AI Security**, and **Evolutionary Computation**, with a focus on adversarial attacks/defenses for DNNs and LLMs, graph model poisoning, and evolutionary optimization.
 
 # 🔥 News
+- *2026*: &nbsp;🎉 Paper **SyncPlan** accepted by **AAAI 2027**!
+- *2026*: &nbsp;🎉 Paper **PhysFD** accepted by **AAAI 2027**!
 - *2026*: &nbsp;🎉 Paper **VeAttack** accepted by **ICLR 2026**!
 - *2026*: &nbsp;🎉 Paper **SeRadar⁺** published in **IEEE TMC** (SCI Q1)!
 - *2026.01*: &nbsp;🎉 Paper **UniBreak** accepted by **IEEE TEVC** (Special Issue, SCI Q1)!
