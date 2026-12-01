@@ -109,6 +109,10 @@ A query-efficient black-box adversarial attack against defensive DNNs via multi-
   *AAAI 2027*, 2026 \
   \[[arXiv](https://arxiv.org/abs/2608.01652)\]
 
+- PhysFD: Synthesizing Signals from Physics for Fault Diagnosis Foundation Models \
+  Zejie Li, Minxuan Hu, Linfeng He, Lucas Qingyang Fang, **Shen You**, Zhongshen Li, Luyang Cai, Pengxu Zhu, Liang Xu, Wenxin Zhang, Junkai Ji, Ka-Chun Wong \
+  *AAAI 2027*, 2026
+
 # 🎖 Honors and Awards
 - *2026* &nbsp; **CityU Research Tuition Scholarship**, City University of Hong Kong (top < 5%)
 - *2025* &nbsp; **CityU Research Tuition Scholarship**, City University of Hong Kong (top < 8%)
