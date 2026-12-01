@@ -106,7 +106,7 @@ A query-efficient black-box adversarial attack against defensive DNNs via multi-
 
 - SyncPlan: Long-Horizon LLM Coordination with Explicit Synchronization and Adaptive Correction \
   **Shen You**, Xiaoming Zhu, Weining Weng, Hefei Mei, ..., Ka-Chun Wong \
-  *arXiv preprint arXiv:2608.01652*, 2026 \
+  *AAAI 2027*, 2026 \
   \[[arXiv](https://arxiv.org/abs/2608.01652)\]
 
 # 🎖 Honors and Awards
