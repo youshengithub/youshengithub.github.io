@@ -38,7 +38,7 @@ My research interests include **Adversarial Machine Learning**, **AI Security**,
 
 <span style="color:#8c1a1a">**Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)**</span>, 2027
 
-[\[Paper\]](https://arxiv.org/abs/2608.01652) [\[Project Page\]](https://youshengithub.github.io/SyncPlan/)
+[\[Paper\]](https://arxiv.org/abs/2608.01652) [\[Project Page\]](https://youshengithub.github.io/SyncPlan-Code/)
 
 A plan-execute-correct framework for long-horizon multi-agent coordination through explicit synchronization and adaptive correction.
 </div>
